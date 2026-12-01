@@ -2401,7 +2401,8 @@
       if (domain === 'gmail.com' || domain === 'googlemail.com') {
         return {
           name: 'Gmail',
-          url: 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(to) +
+          url: 'https://mail.google.com/mail/?authuser=' + encodeURIComponent(email) +
+            '&view=cm&fs=1&to=' + encodeURIComponent(to) +
             '&su=' + encodeURIComponent(subject) +
             '&body=' + encodeURIComponent(body)
         };
