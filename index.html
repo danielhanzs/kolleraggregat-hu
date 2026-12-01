@@ -1487,12 +1487,12 @@
       outline-offset: 2px;
     }
 
-    .company-tax-group {
+    .form-group.company-tax-group {
       display: none;
       margin-top: 12px;
     }
 
-    .company-tax-group.is-visible {
+    .form-group.company-tax-group.is-visible {
       display: flex;
     }
 
@@ -2153,7 +2153,7 @@
                 </div>
               </div>
 
-              <div id="companyTaxGroup" class="form-group company-tax-group">
+              <div id="companyTaxGroup" class="form-group company-tax-group" hidden>
                 <label for="f_tax">Adószám *</label>
                 <input type="text" id="f_tax" name="tax" placeholder="Pl. 12345678-2-02" inputmode="text" />
               </div>
@@ -2337,6 +2337,7 @@
       }
       if (taxGroup) {
         taxGroup.classList.toggle('is-visible', !!isCompany);
+        taxGroup.hidden = !isCompany;
       }
       if (taxInput) {
         taxInput.required = !!isCompany;
