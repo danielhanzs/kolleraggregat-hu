@@ -1439,6 +1439,63 @@
       }
     }
 
+    .customer-type-toggle {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .customer-type-option {
+      position: relative;
+      cursor: pointer;
+    }
+
+    .customer-type-option input {
+      position: absolute;
+      opacity: 0;
+      width: 1px;
+      height: 1px;
+      pointer-events: none;
+    }
+
+    .customer-type-pill {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1.5px solid #cbd5e1;
+      background-color: #f8fafc;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-align: center;
+      transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .customer-type-option input:checked + .customer-type-pill {
+      border-color: var(--amber-dark);
+      background-color: var(--amber-soft);
+      color: var(--text-main);
+      box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.2);
+    }
+
+    .customer-type-option input:focus-visible + .customer-type-pill {
+      outline: 2px solid var(--amber-dark);
+      outline-offset: 2px;
+    }
+
+    .company-tax-group {
+      display: none;
+      margin-top: 12px;
+    }
+
+    .company-tax-group.is-visible {
+      display: flex;
+    }
+
     .form-group {
       display: flex;
       flex-direction: column;
@@ -2066,10 +2123,26 @@
             </div>
 
             <form id="quoteForm" onsubmit="sendQuoteEmail(event)">
+              <div class="form-group" style="margin-bottom: 6px;">
+                <label>Megrendelő típusa *</label>
+                <div class="customer-type-toggle" role="radiogroup" aria-label="Megrendelő típusa">
+                  <label class="customer-type-option">
+                    <input type="radio" name="customer_type" value="Magánszemély" checked
+                      onchange="updateCustomerType()" />
+                    <span class="customer-type-pill">Magánszemély</span>
+                  </label>
+                  <label class="customer-type-option">
+                    <input type="radio" name="customer_type" value="Cég / Vállalkozás"
+                      onchange="updateCustomerType()" />
+                    <span class="customer-type-pill">Cég / Vállalkozás</span>
+                  </label>
+                </div>
+              </div>
+
               <div class="form-grid form-grid-2">
                 <div class="form-group">
-                  <label for="f_name">Név / Cégnév *</label>
-                  <input type="text" id="f_name" name="name" required placeholder="Pl. Kovács János / Példa Kft."
+                  <label for="f_name" id="f_name_label">Név *</label>
+                  <input type="text" id="f_name" name="name" required placeholder="Pl. Kovács János"
                     autocomplete="name" />
                 </div>
 
@@ -2078,7 +2151,14 @@
                   <input type="text" id="f_location" name="location" required placeholder="Pl. Pécs / Siklós / Budapest"
                     autocomplete="address-level2" />
                 </div>
+              </div>
 
+              <div id="companyTaxGroup" class="form-group company-tax-group">
+                <label for="f_tax">Adószám *</label>
+                <input type="text" id="f_tax" name="tax" placeholder="Pl. 12345678-2-02" inputmode="text" />
+              </div>
+
+              <div class="form-grid form-grid-2" style="margin-top: 12px;">
                 <div class="form-group">
                   <label for="f_phone">Telefonszám *</label>
                   <input type="tel" id="f_phone" name="phone" required placeholder="Pl. 06 30 123 4567"
@@ -2089,6 +2169,17 @@
                   <label for="f_email">E-mail cím *</label>
                   <input type="email" id="f_email" name="email" required placeholder="Pl. nev@gmail.com"
                     autocomplete="email" />
+                </div>
+
+                <div class="form-group">
+                  <label for="f_start_date">Várható kezdés (dátum) *</label>
+                  <input type="date" id="f_start_date" name="start_date" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="f_days">Időtartam (hány napra) *</label>
+                  <input type="number" id="f_days" name="days" min="1" max="365" required placeholder="Pl. 3"
+                    inputmode="numeric" />
                 </div>
 
                 <div class="form-group">
@@ -2110,12 +2201,6 @@
                     <option value="Helyszíni üzemeltetés és felügyelet">Helyszíni üzemeltetés és felügyelet</option>
                   </select>
                 </div>
-              </div>
-
-              <div class="form-group" style="margin-top: 12px;">
-                <label for="f_duration">Várható időpont és időtartam (hány napra) *</label>
-                <input type="text" id="f_duration" name="duration" required
-                  placeholder="Pl. 2026. december 10., 4 napra" />
               </div>
 
               <div class="form-group" style="margin-top: 12px;">
@@ -2235,12 +2320,50 @@
       });
     })();
 
+    function updateCustomerType() {
+      var selected = document.querySelector('input[name="customer_type"]:checked');
+      var isCompany = selected && selected.value === 'Cég / Vállalkozás';
+      var nameLabel = document.getElementById('f_name_label');
+      var nameInput = document.getElementById('f_name');
+      var taxGroup = document.getElementById('companyTaxGroup');
+      var taxInput = document.getElementById('f_tax');
+
+      if (nameLabel) {
+        nameLabel.textContent = isCompany ? 'Cégnév *' : 'Név *';
+      }
+      if (nameInput) {
+        nameInput.placeholder = isCompany ? 'Pl. Példa Kft.' : 'Pl. Kovács János';
+        nameInput.setAttribute('autocomplete', isCompany ? 'organization' : 'name');
+      }
+      if (taxGroup) {
+        taxGroup.classList.toggle('is-visible', !!isCompany);
+      }
+      if (taxInput) {
+        taxInput.required = !!isCompany;
+        if (!isCompany) {
+          taxInput.value = '';
+        }
+      }
+    }
+
+    function formatHuDate(isoDate) {
+      if (!isoDate) return '-';
+      var parts = isoDate.split('-');
+      if (parts.length !== 3) return isoDate;
+      return parts[0] + '. ' + parts[1] + '. ' + parts[2] + '.';
+    }
+
     function buildEmailPayload() {
+      var selectedType = document.querySelector('input[name="customer_type"]:checked');
+      var customerType = selectedType ? selectedType.value : 'Magánszemély';
+      var isCompany = customerType === 'Cég / Vállalkozás';
       var name = document.getElementById('f_name').value.trim();
+      var tax = document.getElementById('f_tax').value.trim();
       var phone = document.getElementById('f_phone').value.trim();
       var email = document.getElementById('f_email').value.trim();
       var location = document.getElementById('f_location').value.trim();
-      var duration = document.getElementById('f_duration').value.trim();
+      var startDate = document.getElementById('f_start_date').value;
+      var days = document.getElementById('f_days').value.trim();
       var power = document.getElementById('f_power').value;
       var service = document.getElementById('f_service').value;
       var notes = document.getElementById('f_notes').value.trim();
@@ -2249,11 +2372,14 @@
       var body =
         'Tisztelt Koller László Dávid!\n\n' +
         'Az alábbi adatokkal szeretnék aggregátor bérlésre / villamos telepítésre ajánlatot kérni:\n\n' +
-        '• Név / Cégnév: ' + (name || '-') + '\n' +
+        '• Megrendelő típusa: ' + customerType + '\n' +
+        '• ' + (isCompany ? 'Cégnév' : 'Név') + ': ' + (name || '-') + '\n' +
+        (isCompany ? '• Adószám: ' + (tax || '-') + '\n' : '') +
         '• Telefonszám: ' + (phone || '-') + '\n' +
         '• E-mail cím: ' + (email || '-') + '\n' +
         '• Munkavégzés helyszíne (település): ' + (location || '-') + '\n' +
-        '• Várható időpont és időtartam: ' + (duration || '-') + '\n' +
+        '• Várható kezdés: ' + formatHuDate(startDate) + '\n' +
+        '• Várható időtartam: ' + (days ? days + ' nap' : '-') + '\n' +
         '• Igényelt teljesítmény: ' + power + '\n' +
         '• Kért szolgáltatások: ' + service + '\n' +
         '• Rövid leírás: ' + (notes || '-') + '\n\n' +
