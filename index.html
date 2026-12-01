@@ -2074,21 +2074,21 @@
                 </div>
 
                 <div class="form-group">
-                  <label for="f_contact">Telefonszám és E-mail cím *</label>
-                  <input type="text" id="f_contact" name="contact" required
-                    placeholder="Pl. 06 30 123 4567, nev@email.hu" autocomplete="tel" />
-                </div>
-
-                <div class="form-group">
                   <label for="f_location">Munkavégzés helyszíne (település) *</label>
                   <input type="text" id="f_location" name="location" required placeholder="Pl. Pécs / Siklós / Budapest"
                     autocomplete="address-level2" />
                 </div>
 
                 <div class="form-group">
-                  <label for="f_duration">Várható időpont és időtartam (hány napra) *</label>
-                  <input type="text" id="f_duration" name="duration" required
-                    placeholder="Pl. 2026. december 10., 4 napra" />
+                  <label for="f_phone">Telefonszám *</label>
+                  <input type="tel" id="f_phone" name="phone" required placeholder="Pl. 06 30 123 4567"
+                    autocomplete="tel" />
+                </div>
+
+                <div class="form-group">
+                  <label for="f_email">E-mail cím *</label>
+                  <input type="email" id="f_email" name="email" required placeholder="Pl. nev@gmail.com"
+                    autocomplete="email" />
                 </div>
 
                 <div class="form-group">
@@ -2110,6 +2110,12 @@
                     <option value="Helyszíni üzemeltetés és felügyelet">Helyszíni üzemeltetés és felügyelet</option>
                   </select>
                 </div>
+              </div>
+
+              <div class="form-group" style="margin-top: 12px;">
+                <label for="f_duration">Várható időpont és időtartam (hány napra) *</label>
+                <input type="text" id="f_duration" name="duration" required
+                  placeholder="Pl. 2026. december 10., 4 napra" />
               </div>
 
               <div class="form-group" style="margin-top: 12px;">
@@ -2231,7 +2237,8 @@
 
     function buildEmailPayload() {
       var name = document.getElementById('f_name').value.trim();
-      var contact = document.getElementById('f_contact').value.trim();
+      var phone = document.getElementById('f_phone').value.trim();
+      var email = document.getElementById('f_email').value.trim();
       var location = document.getElementById('f_location').value.trim();
       var duration = document.getElementById('f_duration').value.trim();
       var power = document.getElementById('f_power').value;
@@ -2243,7 +2250,8 @@
         'Tisztelt Koller László Dávid!\n\n' +
         'Az alábbi adatokkal szeretnék aggregátor bérlésre / villamos telepítésre ajánlatot kérni:\n\n' +
         '• Név / Cégnév: ' + (name || '-') + '\n' +
-        '• Telefonszám és E-mail cím: ' + (contact || '-') + '\n' +
+        '• Telefonszám: ' + (phone || '-') + '\n' +
+        '• E-mail cím: ' + (email || '-') + '\n' +
         '• Munkavégzés helyszíne (település): ' + (location || '-') + '\n' +
         '• Várható időpont és időtartam: ' + (duration || '-') + '\n' +
         '• Igényelt teljesítmény: ' + power + '\n' +
@@ -2251,20 +2259,87 @@
         '• Rövid leírás: ' + (notes || '-') + '\n\n' +
         'Üdvözlettel:\n' + (name || '');
 
-      return { subject: subject, body: body };
+      return { subject: subject, body: body, email: email };
+    }
+
+    function detectDesktopWebmail(email, subject, body) {
+      var isMobile = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || '');
+      if (isMobile || !email || email.indexOf('@') === -1) {
+        return null;
+      }
+
+      var domain = email.split('@').pop().toLowerCase().trim();
+      var to = 'info@kolleraggregat.hu';
+
+      if (domain === 'gmail.com' || domain === 'googlemail.com') {
+        return {
+          name: 'Gmail',
+          url: 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(to) +
+            '&su=' + encodeURIComponent(subject) +
+            '&body=' + encodeURIComponent(body)
+        };
+      }
+
+      if (
+        domain === 'outlook.com' ||
+        domain === 'outlook.hu' ||
+        domain === 'hotmail.com' ||
+        domain === 'hotmail.hu' ||
+        domain === 'live.com' ||
+        domain === 'msn.com'
+      ) {
+        return {
+          name: 'Outlook',
+          url: 'https://outlook.live.com/mail/0/deeplink/compose?to=' + encodeURIComponent(to) +
+            '&subject=' + encodeURIComponent(subject) +
+            '&body=' + encodeURIComponent(body)
+        };
+      }
+
+      if (domain === 'yahoo.com' || domain === 'yahoo.hu') {
+        return {
+          name: 'Yahoo Mail',
+          url: 'https://compose.mail.yahoo.com/?to=' + encodeURIComponent(to) +
+            '&subject=' + encodeURIComponent(subject) +
+            '&body=' + encodeURIComponent(body)
+        };
+      }
+
+      return null;
     }
 
     function sendQuoteEmail(event) {
       event.preventDefault();
       var payload = buildEmailPayload();
+      var formFeedback = document.getElementById('formFeedback');
+      var webmail = detectDesktopWebmail(payload.email, payload.subject, payload.body);
+
+      if (webmail) {
+        var opened = window.open(webmail.url, '_blank', 'noopener,noreferrer');
+        if (formFeedback) {
+          formFeedback.innerHTML =
+            'A(z) <strong>' + webmail.name + '</strong> levélíró előkészítve. ' +
+            (opened
+              ? 'Ha nem jelent meg az új lapon, '
+              : 'A böngésző blokkolta az új lapot — ') +
+            '<a href="' + webmail.url + '" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; font-weight: 800;">kattintson ide a megnyitáshoz ↗</a>, ' +
+            'vagy használja a <strong>„Szöveg másolása vágólapra”</strong> gombot.';
+          formFeedback.style.display = 'block';
+        }
+        return;
+      }
+
       var mailtoUrl =
         'mailto:info@kolleraggregat.hu?subject=' +
         encodeURIComponent(payload.subject) +
         '&body=' +
         encodeURIComponent(payload.body);
 
-      var formFeedback = document.getElementById('formFeedback');
       if (formFeedback) {
+        formFeedback.innerHTML =
+          'Az ajánlatkérő e-mail előkészítve. Ha a levelezőprogramja nem nyílt meg automatikusan, kattintson a ' +
+          '<strong>„Szöveg másolása vágólapra”</strong> gombra, vagy hívjon minket a ' +
+          '<a href="tel:+36304798333" style="text-decoration: underline;">+36 30 479 8333</a> számon.';
         formFeedback.style.display = 'block';
       }
 
