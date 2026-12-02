@@ -1,9 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.kolleraggregat.hu/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.kolleraggregat.hu/kepek/hero-kolleraggregat-1200w.jpg</image:loc>
+      <image:title>Hangszigetelt 40 kVA dízel aggregátor szakszerű telepítéssel</image:title>
+      <image:caption>Hangszigetelt 40 kVA dízel aggregátor kültéri elosztószekrénnyel és szabványos földeléssel</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.kolleraggregat.hu/kepek/atlas-copco-qas40-1080w.jpg</image:loc>
+      <image:title>Atlas Copco QAS 40 (40 kVA) hangszigetelt aggregátor</image:title>
+      <image:caption>Atlas Copco QAS 40 hangszigetelt dízel aggregátor bérbeadás ipari kábelekkel</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.kolleraggregat.hu/kepek/zordan-lmde80-dmeu-1080w.jpg</image:loc>
+      <image:title>Zordan LMDE 80 DMEU (80 kVA) Super Silent aggregátor</image:title>
+      <image:caption>Zordan LMDE 80 DMEU 80 kVA hangszigetelt ipari dízel aggregátor bérbeadás</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.kolleraggregat.hu/kepek/partner-200kva-1080w.jpg</image:loc>
+      <image:title>80–200 kVA ipari aggregátor bérbeadás</image:title>
+      <image:caption>Nagy teljesítményű 200 kVA ipari aggregátor rozsdamentes elosztószekrénnyel</image:caption>
+    </image:image>
   </url>
 </urlset>
