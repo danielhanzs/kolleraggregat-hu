@@ -17,6 +17,10 @@
   <link rel="alternate" hreflang="hu-HU" href="https://www.kolleraggregat.hu/" />
   <link rel="icon" type="image/svg+xml"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Crect x='6' y='6' width='52' height='52' rx='10' fill='%23f59e0b'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='34' font-weight='900' fill='%230f172a' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E" />
+  <link rel="preload" as="image" href="kepek/hero-kolleraggregat-800w.jpg"
+    imagesrcset="kepek/hero-kolleraggregat-480w.jpg 480w, kepek/hero-kolleraggregat-800w.jpg 800w, kepek/hero-kolleraggregat-1200w.jpg 1200w"
+    imagesizes="(min-width: 960px) 440px, (min-width: 768px) calc(100vw - 48px), calc(100vw - 28px)"
+    fetchpriority="high" />
 
   <!-- Open Graph / közösségi megosztás -->
   <meta property="og:type" content="website" />
@@ -26,7 +30,9 @@
   <meta property="og:title" content="Aggregátor bérbeadás 5–200 kVA és villamos telepítés | kolleraggregat.hu" />
   <meta property="og:description"
     content="Hangszigetelt dízel aggregátorok 5–200 kVA-ig (Atlas Copco 40 kVA, Zordan 80 kVA, ipari gépek) szakszerű villamos telepítéssel, díjmentes ipari kábelezéssel és elosztószekrényekkel, országosan." />
-  <meta property="og:image" content="https://www.kolleraggregat.hu/kepek/hero-kolleraggregat.jpg" />
+  <meta property="og:image" content="https://www.kolleraggregat.hu/kepek/hero-kolleraggregat-1200w.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="670" />
   <meta property="og:image:alt"
     content="Hangszigetelt dízel aggregátor szakszerű kültéri elosztószekrénnyel és földeléssel telepítve" />
 
@@ -35,7 +41,7 @@
   <meta name="twitter:title" content="Aggregátor bérbeadás 5–200 kVA és villamos telepítés | kolleraggregat.hu" />
   <meta name="twitter:description"
     content="Hangszigetelt aggregátor bérbeadás 5–200 kVA-ig és kulcsrakész villamos telepítés saját kábelezéssel, Baranya megyéből országosan." />
-  <meta name="twitter:image" content="https://www.kolleraggregat.hu/kepek/hero-kolleraggregat.jpg" />
+  <meta name="twitter:image" content="https://www.kolleraggregat.hu/kepek/hero-kolleraggregat-1200w.jpg" />
 
   <!-- Strukturált adatok (Schema.org JSON-LD) -->
   <script type="application/ld+json">
@@ -55,7 +61,7 @@
           "@id": "https://www.kolleraggregat.hu/#business",
           "name": "Kolleraggregat.hu – Koller László Dávid villanyszerelő",
           "url": "https://www.kolleraggregat.hu/",
-          "image": "https://www.kolleraggregat.hu/kepek/hero-kolleraggregat.jpg",
+          "image": "https://www.kolleraggregat.hu/kepek/hero-kolleraggregat-1200w.jpg",
           "telephone": "+36304798333",
           "email": "info@kolleraggregat.hu",
           "priceRange": "$$",
@@ -252,6 +258,40 @@
     a {
       text-decoration: none;
       color: inherit;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid var(--amber-dark);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+
+    .site-header :focus-visible,
+    .hero :focus-visible,
+    .section-dark :focus-visible,
+    .site-footer :focus-visible {
+      outline-color: var(--amber);
+    }
+
+    .skip-link {
+      position: fixed;
+      top: -120px;
+      left: 14px;
+      z-index: 100;
+      padding: 10px 16px;
+      background-color: var(--amber);
+      color: var(--bg-dark);
+      font-size: 14px;
+      font-weight: 800;
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(2, 6, 23, 0.35);
+      transition: top 0.15s ease;
+    }
+
+    .skip-link:focus {
+      top: 12px;
     }
 
     .container {
@@ -647,8 +687,20 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
       .dot-pulse {
         animation: none;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
       }
     }
 
@@ -1503,7 +1555,8 @@
       min-width: 0;
     }
 
-    .form-group label {
+    .form-group label,
+    .form-group-label {
       font-size: 13px;
       font-weight: 700;
       color: var(--text-main);
@@ -1620,6 +1673,7 @@
 </head>
 
 <body>
+  <a class="skip-link" href="#top">Ugrás a tartalomhoz</a>
 
   <!-- Fejléc -->
   <header class="site-header">
@@ -1704,10 +1758,13 @@
         </div>
 
         <div class="media-frame">
-          <img src="kepek/hero-kolleraggregat.jpg"
+          <img src="kepek/hero-kolleraggregat-800w.jpg"
+            srcset="kepek/hero-kolleraggregat-480w.jpg 480w, kepek/hero-kolleraggregat-800w.jpg 800w, kepek/hero-kolleraggregat-1200w.jpg 1200w"
+            sizes="(min-width: 960px) 440px, (min-width: 768px) calc(100vw - 48px), calc(100vw - 28px)"
+            width="1376" height="768"
             alt="Hangszigetelt 40 kVA dízel aggregátor szakszerű kültéri elosztószekrénnyel és földeléssel telepítve"
             fetchpriority="high" decoding="async"
-            onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 800 500%22%3E%3Crect width=%22800%22 height=%22500%22 fill=%22%231e293b%22/%3E%3Crect x=%2290%22 y=%22140%22 width=%22380%22 height=%22220%22 rx=%2212%22 fill=%22%23f59e0b%22/%3E%3Crect x=%2290%22 y=%22140%22 width=%2295%22 height=%22220%22 fill=%22%23334155%22/%3E%3Crect x=%2275%22 y=%22340%22 width=%22410%22 height=%2236%22 rx=%226%22 fill=%22%230f172a%22/%3E%3Crect x=%22540%22 y=%22190%22 width=%22110%22 height=%22160%22 rx=%228%22 fill=%22%23cbd5e1%22/%3E%3Cpath d=%22M470 300 C 500 350, 520 350, 540 310%22 stroke=%22%23020617%22 stroke-width=%2210%22 fill=%22none%22/%3E%3Ctext x=%22400%22 y=%22435%22 font-family=%22sans-serif%22 font-size=%2222%22 font-weight=%22bold%22 fill=%22%23f8fafc%22 text-anchor=%22middle%22%3EKOLLERAGGREGAT.HU %E2%80%A2 Kulcsrak%C3%A9sz telep%C3%ADt%C3%A9s%3C/text%3E%3C/svg%3E';" />
+            onerror="this.onerror=null;this.srcset='';this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 800 500%22%3E%3Crect width=%22800%22 height=%22500%22 fill=%22%231e293b%22/%3E%3Crect x=%2290%22 y=%22140%22 width=%22380%22 height=%22220%22 rx=%2212%22 fill=%22%23f59e0b%22/%3E%3Crect x=%2290%22 y=%22140%22 width=%2295%22 height=%22220%22 fill=%22%23334155%22/%3E%3Crect x=%2275%22 y=%22340%22 width=%22410%22 height=%2236%22 rx=%226%22 fill=%22%230f172a%22/%3E%3Crect x=%22540%22 y=%22190%22 width=%22110%22 height=%22160%22 rx=%228%22 fill=%22%23cbd5e1%22/%3E%3Cpath d=%22M470 300 C 500 350, 520 350, 540 310%22 stroke=%22%23020617%22 stroke-width=%2210%22 fill=%22none%22/%3E%3Ctext x=%22400%22 y=%22435%22 font-family=%22sans-serif%22 font-size=%2222%22 font-weight=%22bold%22 fill=%22%23f8fafc%22 text-anchor=%22middle%22%3EKOLLERAGGREGAT.HU %E2%80%A2 Kulcsrak%C3%A9sz telep%C3%ADt%C3%A9s%3C/text%3E%3C/svg%3E';" />
           <div class="media-caption">
             <strong>Komplett kivitelezés:</strong> Hangszigetelt áramfejlesztő + kültéri elosztószekrény + szabványos
             földelés egy kézből.
@@ -1780,9 +1837,12 @@
           <article class="machine-card">
             <div class="machine-img-wrap">
               <span class="machine-badge">40 kVA • Saját gép</span>
-              <img src="kepek/atlas-copco-qas40.jpg"
+              <img src="kepek/atlas-copco-qas40-720w.jpg"
+                srcset="kepek/atlas-copco-qas40-400w.jpg 400w, kepek/atlas-copco-qas40-720w.jpg 720w, kepek/atlas-copco-qas40-1080w.jpg 1080w"
+                sizes="(min-width: 1024px) 344px, (min-width: 768px) calc((100vw - 68px) / 2), calc(100vw - 28px)"
+                width="1200" height="896"
                 alt="Atlas Copco QAS 40 hangszigetelt dízel aggregátor ipari kábelekkel" loading="lazy" decoding="async"
-                onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 420%22%3E%3Crect width=%22640%22 height=%22420%22 fill=%22%23e2e8f0%22/%3E%3Crect x=%2280%22 y=%2295%22 width=%22480%22 height=%22220%22 rx=%2210%22 fill=%22%23f59e0b%22/%3E%3Crect x=%2280%22 y=%2295%22 width=%22120%22 height=%22220%22 fill=%22%23334155%22/%3E%3Crect x=%2265%22 y=%22300%22 width=%22510%22 height=%2238%22 rx=%226%22 fill=%22%231e293b%22/%3E%3Ctext x=%22320%22 y=%22385%22 font-family=%22sans-serif%22 font-size=%2220%22 font-weight=%22bold%22 fill=%22%230f172a%22 text-anchor=%22middle%22%3EAtlas Copco QAS 40 (40 kVA)%3C/text%3E%3C/svg%3E';" />
+                onerror="this.onerror=null;this.srcset='';this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 420%22%3E%3Crect width=%22640%22 height=%22420%22 fill=%22%23e2e8f0%22/%3E%3Crect x=%2280%22 y=%2295%22 width=%22480%22 height=%22220%22 rx=%2210%22 fill=%22%23f59e0b%22/%3E%3Crect x=%2280%22 y=%2295%22 width=%22120%22 height=%22220%22 fill=%22%23334155%22/%3E%3Crect x=%2265%22 y=%22300%22 width=%22510%22 height=%2238%22 rx=%226%22 fill=%22%231e293b%22/%3E%3Ctext x=%22320%22 y=%22385%22 font-family=%22sans-serif%22 font-size=%2220%22 font-weight=%22bold%22 fill=%22%230f172a%22 text-anchor=%22middle%22%3EAtlas Copco QAS 40 (40 kVA)%3C/text%3E%3C/svg%3E';" />
             </div>
             <div class="machine-body">
               <h3 class="machine-title">Atlas Copco QAS 40</h3>
@@ -1813,9 +1873,12 @@
           <article class="machine-card featured">
             <div class="machine-img-wrap">
               <span class="machine-badge">80 kVA • Super Silent</span>
-              <img src="kepek/zordan-lmde80-dmeu.jpg"
+              <img src="kepek/zordan-lmde80-dmeu-720w.jpg"
+                srcset="kepek/zordan-lmde80-dmeu-400w.jpg 400w, kepek/zordan-lmde80-dmeu-720w.jpg 720w, kepek/zordan-lmde80-dmeu-1080w.jpg 1080w"
+                sizes="(min-width: 1024px) 344px, (min-width: 768px) calc((100vw - 68px) / 2), calc(100vw - 28px)"
+                width="1200" height="896"
                 alt="Zordan LMDE 80 DMEU 80 kVA hangszigetelt ipari dízel aggregátor" loading="lazy" decoding="async"
-                onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 420%22%3E%3Crect width=%22640%22 height=%22420%22 fill=%22%23e2e8f0%22/%3E%3Crect x=%2285%22 y=%2270%22 width=%2295%22 height=%22230%22 fill=%22%230f172a%22/%3E%3Crect x=%22110%22 y=%22105%22 width=%22430%22 height=%22195%22 rx=%228%22 fill=%22%23ffffff%22 stroke=%22%23cbd5e1%22 stroke-width=%222%22/%3E%3Crect x=%22105%22 y=%22295%22 width=%22440%22 height=%2248%22 rx=%226%22 fill=%22%230f172a%22/%3E%3Ctext x=%22320%22 y=%22385%22 font-family=%22sans-serif%22 font-size=%2220%22 font-weight=%22bold%22 fill=%22%230f172a%22 text-anchor=%22middle%22%3EZordan LMDE 80 DMEU (80 kVA)%3C/text%3E%3C/svg%3E';" />
+                onerror="this.onerror=null;this.srcset='';this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 420%22%3E%3Crect width=%22640%22 height=%22420%22 fill=%22%23e2e8f0%22/%3E%3Crect x=%2285%22 y=%2270%22 width=%2295%22 height=%22230%22 fill=%22%230f172a%22/%3E%3Crect x=%22110%22 y=%22105%22 width=%22430%22 height=%22195%22 rx=%228%22 fill=%22%23ffffff%22 stroke=%22%23cbd5e1%22 stroke-width=%222%22/%3E%3Crect x=%22105%22 y=%22295%22 width=%22440%22 height=%2248%22 rx=%226%22 fill=%22%230f172a%22/%3E%3Ctext x=%22320%22 y=%22385%22 font-family=%22sans-serif%22 font-size=%2220%22 font-weight=%22bold%22 fill=%22%230f172a%22 text-anchor=%22middle%22%3EZordan LMDE 80 DMEU (80 kVA)%3C/text%3E%3C/svg%3E';" />
             </div>
             <div class="machine-body">
               <h3 class="machine-title">Zordan LMDE 80 DMEU</h3>
@@ -1846,10 +1909,13 @@
           <article class="machine-card">
             <div class="machine-img-wrap">
               <span class="machine-badge">80–200 kVA • Partneri háttér</span>
-              <img src="kepek/partner-200kva.jpg"
+              <img src="kepek/partner-200kva-720w.jpg"
+                srcset="kepek/partner-200kva-400w.jpg 400w, kepek/partner-200kva-720w.jpg 720w, kepek/partner-200kva-1080w.jpg 1080w"
+                sizes="(min-width: 1024px) 344px, (min-width: 768px) calc((100vw - 68px) / 2), calc(100vw - 28px)"
+                width="1376" height="768"
                 alt="Nagy teljesítményű 200 kVA ipari aggregátor rozsdamentes elosztószekrénnyel" loading="lazy"
                 decoding="async"
-                onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 420%22%3E%3Crect width=%22640%22 height=%22420%22 fill=%22%23e2e8f0%22/%3E%3Crect x=%22110%22 y=%2295%22 width=%22420%22 height=%22200%22 rx=%228%22 fill=%22%23f8fafc%22 stroke=%22%2394a3b8%22 stroke-width=%222%22/%3E%3Crect x=%22100%22 y=%22285%22 width=%22440%22 height=%2245%22 rx=%226%22 fill=%22%23334155%22/%3E%3Ctext x=%22320%22 y=%22385%22 font-family=%22sans-serif%22 font-size=%2220%22 font-weight=%22bold%22 fill=%22%230f172a%22 text-anchor=%22middle%22%3EIpari egys%C3%A9gek 200 kVA-ig%3C/text%3E%3C/svg%3E';" />
+                onerror="this.onerror=null;this.srcset='';this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 420%22%3E%3Crect width=%22640%22 height=%22420%22 fill=%22%23e2e8f0%22/%3E%3Crect x=%22110%22 y=%2295%22 width=%22420%22 height=%22200%22 rx=%228%22 fill=%22%23f8fafc%22 stroke=%22%2394a3b8%22 stroke-width=%222%22/%3E%3Crect x=%22100%22 y=%22285%22 width=%22440%22 height=%2245%22 rx=%226%22 fill=%22%23334155%22/%3E%3Ctext x=%22320%22 y=%22385%22 font-family=%22sans-serif%22 font-size=%2220%22 font-weight=%22bold%22 fill=%22%230f172a%22 text-anchor=%22middle%22%3EIpari egys%C3%A9gek 200 kVA-ig%3C/text%3E%3C/svg%3E';" />
             </div>
             <div class="machine-body">
               <h3 class="machine-title">80 kVA felett 200 kVA-ig</h3>
@@ -2124,8 +2190,8 @@
 
             <form id="quoteForm" onsubmit="sendQuoteEmail(event)">
               <div class="form-group" style="margin-bottom: 6px;">
-                <label>Megrendelő típusa *</label>
-                <div class="customer-type-toggle" role="radiogroup" aria-label="Megrendelő típusa">
+                <span id="customerTypeLabel" class="form-group-label">Megrendelő típusa *</span>
+                <div class="customer-type-toggle" role="radiogroup" aria-labelledby="customerTypeLabel">
                   <label class="customer-type-option">
                     <input type="radio" name="customer_type" value="Magánszemély" checked
                       onchange="updateCustomerType()" />
