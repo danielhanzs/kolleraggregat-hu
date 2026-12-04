@@ -1,0 +1,49 @@
+# Kolleraggregat.hu – Aggregátor bérlés és villamos telepítés (5–200 kVA)
+
+> A Kolleraggregat.hu (Koller László Dávid villanyszerelő egyéni vállalkozó) 5–200 kVA teljesítményű hangszigetelt dízel aggregátorok bérbeadását és kulcsrakész villanyszerelői telepítését végzi drávaszerdahelyi központtal, Baranya vármegyében és Magyarország egész területén. Minden bérléshez díjmentes 400V / 230V CEE ipari gumikábelezés és szabványos elosztószekrény jár, 3 napos bérléstől pedig a helyszíni beüzemelés és földelés is ingyenes.
+
+## Főoldal és géppark aloldalak
+
+- [Főoldal – Aggregátor bérlés 5–200 kVA](https://www.kolleraggregat.hu/): Áttekintés az aggregátor bérlésről, előnyökről, szolgáltatásokról, átlátható ártáblázatról, gyakori kérdésekről és ajánlatkérő űrlapról.
+- [Atlas Copco QAS 40 (40 kVA) aggregátor bérlés](https://www.kolleraggregat.hu/atlas-copco-qas-40.html): Saját tulajdonú 40 kVA / 32 kW (3 × 57,7 A) hangszigetelt Kubota motoros dízel aggregátor bérlése 13 900 Ft/nap-tól, 67 dB(A) zajszinttel.
+- [Zordan LMDE 80 DMEU (80 kVA) aggregátor bérlés](https://www.kolleraggregat.hu/zordan-lmde-80-dmeu.html): Saját tulajdonú 80 kVA / 64 kW (3 × 115 A) Super Silent Deutz motoros ipari dízel aggregátor bérlése 17 900 Ft/nap-tól, 63–65 dB(A) zajszinttel.
+- [80 kVA felett 200 kVA-ig ipari aggregátor bérlés](https://www.kolleraggregat.hu/ipari-aggregator-80-200-kva.html): 100–200 kVA teljesítményű hangszigetelt konténeres/burkolt ipari egységek partneri gépparkból, teljes kábelezéssel és opcionális helyszíni felügyelettel, egyedi projektajánlat alapján.
+
+## Géppark és bérleti díjak (Ft/nap)
+
+- **Atlas Copco QAS 40 (40 kVA / 32 kW, ESP 44 kVA):**
+  - 1–3 napos bérlés: 17 900 Ft/nap
+  - 4–10 napos bérlés: 15 900 Ft/nap
+  - Hosszú táv (10+ nap): 13 900 Ft/nap
+  - Kaució: 180 000 Ft
+  - Fogyasztás: kb. 5–9 liter/óra | Zajszint (7 m): 67 dB(A) | Védelem: FI-relé, 110% kármentő alváz
+  - Ajánlott felhasználás: családi házak, pékségek, építkezések, rendezvények, tervezett E.ON áramszünetek.
+- **Zordan LMDE 80 DMEU (80 kVA / 64 kW, ESP kb. 88 kVA):**
+  - 1–3 napos bérlés: 22 900 Ft/nap
+  - 4–10 napos bérlés: 20 900 Ft/nap
+  - Hosszú táv (10+ nap): 17 900 Ft/nap
+  - Kaució: 300 000 Ft
+  - Fogyasztás: kb. 11–16 liter/óra | Zajszint (7 m): 63–65 dB(A) Super Silent | Védelem: FI-relé, kármentő alváz, elosztók
+  - Ajánlott felhasználás: nagy indítóáramú gépek, daruk, üzemek, hűtőházak, szárítók, fesztiválok.
+- **80 kVA felett 200 kVA-ig (100–200 kVA):**
+  - Árazás: egyedi projektajánlat alapján.
+  - Ajánlott felhasználás: nagyobb ipari beruházások, gyárleállások, nagyszabású rendezvények.
+
+## Szolgáltatási feltételek és díjak
+
+- **Üzemmód:** A bérleti díjak napi 8–12 üzemórás használatra és teli tankos átadás-átvételre vonatkoznak.
+- **Ipari kábelezés és elosztószekrények (400V / 230V CEE):** Díjmentes a bérlés mellé.
+- **Helyszíni beüzemelés és szabványos földelés:** 3 napos bérléstől ingyenes (1–2 napos bérlésnél egyszeri 15 000 Ft).
+- **Épülethálózatra kötés / hálózatleválasztás (pl. tervezett E.ON áramszünethez):** 25 000 – 35 000 Ft-tól (helyszíntől függően).
+- **Kiszállási díj:** Baranya vármegyében (Pécs, Siklós, Harkány, Mohács, Komló és környéke) 10 000 – 15 000 Ft oda-vissza fix díj; országosan 300 – 350 Ft/km (oda-vissza számolva).
+- **Kiegészítő szolgáltatások:** Díjmentes előzetes teljesítmény-méretezés, igény esetén helyszíni üzemeltetés és felügyelet.
+
+## Elérhetőségek és vállalkozói adatok
+
+- **Vállalkozó:** Koller László Dávid egyéni vállalkozó (villanyszerelő)
+- **Adószám:** 68638179-2-22
+- **Telephely:** 7847 Drávaszerdahely, Kossuth utca 59., Baranya vármegye, Magyarország
+- **Telefon (hívható egész héten):** +36 30 479 8333 (06 30 479 8333)
+- **E-mail:** info@kolleraggregat.hu
+- **Weboldal:** https://www.kolleraggregat.hu/
+- **Dokumentumok:** [ÁSZF](https://www.kolleraggregat.hu/dokumentumok/ASZF.pdf), [Adatkezelési tájékoztató](https://www.kolleraggregat.hu/dokumentumok/Adatkezelesi_tajekoztato.pdf)

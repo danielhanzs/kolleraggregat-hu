@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.kolleraggregat.hu/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -25,6 +25,39 @@
       <image:loc>https://www.kolleraggregat.hu/kepek/partner-200kva-1080w.jpg</image:loc>
       <image:title>80–200 kVA ipari aggregátor bérbeadás</image:title>
       <image:caption>Nagy teljesítményű 200 kVA ipari aggregátor rozsdamentes elosztószekrénnyel</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.kolleraggregat.hu/atlas-copco-qas-40.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.kolleraggregat.hu/kepek/atlas-copco-qas40-1080w.jpg</image:loc>
+      <image:title>Atlas Copco QAS 40 (40 kVA) aggregátor bérlés</image:title>
+      <image:caption>Atlas Copco QAS 40 hangszigetelt dízel aggregátor bérlése ipari kábelekkel és elosztóval</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.kolleraggregat.hu/zordan-lmde-80-dmeu.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.kolleraggregat.hu/kepek/zordan-lmde80-dmeu-1080w.jpg</image:loc>
+      <image:title>Zordan LMDE 80 DMEU (80 kVA) aggregátor bérlés</image:title>
+      <image:caption>Zordan LMDE 80 DMEU 80 kVA Super Silent hangszigetelt ipari dízel aggregátor bérlés</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.kolleraggregat.hu/ipari-aggregator-80-200-kva.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.kolleraggregat.hu/kepek/partner-200kva-1080w.jpg</image:loc>
+      <image:title>80–200 kVA ipari aggregátor bérlés</image:title>
+      <image:caption>Nagy teljesítményű 100–200 kVA ipari aggregátor rozsdamentes elosztószekrénnyel</image:caption>
     </image:image>
   </url>
 </urlset>
