@@ -60,4 +60,26 @@
       <image:caption>Nagy teljesítményű 100–200 kVA ipari aggregátor rozsdamentes elosztószekrénnyel</image:caption>
     </image:image>
   </url>
+  <url>
+    <loc>https://www.kolleraggregat.hu/tervezett-aramszunet-athidalas</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.kolleraggregat.hu/kepek/hero-kolleraggregat-1200w.jpg</image:loc>
+      <image:title>Tervezett E.ON áramszünet áthidalása aggregátorral</image:title>
+      <image:caption>Hangszigetelt aggregátor szakszerű hálózatleválasztással és földeléssel telepítve</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.kolleraggregat.hu/rendezveny-aggregator-berles</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.kolleraggregat.hu/kepek/zordan-lmde80-dmeu-1080w.jpg</image:loc>
+      <image:title>Rendezvény és esküvő aggregátor bérlés (63–67 dB(A))</image:title>
+      <image:caption>Extra halk Super Silent dízel aggregátor rendezvényekre, esküvőkre és fesztiválokra</image:caption>
+    </image:image>
+  </url>
 </urlset>

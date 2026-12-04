@@ -8,6 +8,8 @@
 - Atlas Copco QAS 40 (40 kVA): https://www.kolleraggregat.hu/atlas-copco-qas-40
 - Zordan LMDE 80 DMEU (80 kVA): https://www.kolleraggregat.hu/zordan-lmde-80-dmeu
 - 80 kVA felett 200 kVA-ig: https://www.kolleraggregat.hu/ipari-aggregator-80-200-kva
+- Tervezett E.ON áramszünet áthidalása: https://www.kolleraggregat.hu/tervezett-aramszunet-athidalas
+- Rendezvény és esküvő aggregátor bérlés: https://www.kolleraggregat.hu/rendezveny-aggregator-berles
 - Tömör LLM összefoglaló: https://www.kolleraggregat.hu/llms.txt
 - XML oldaltérkép: https://www.kolleraggregat.hu/sitemap.xml
 
