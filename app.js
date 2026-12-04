@@ -67,6 +67,16 @@
     }
   }
 
+  // Mai dátum minimum beállítása a kezdési dátum mezőn
+  var startDateInput = document.getElementById('f_start_date');
+  if (startDateInput && !startDateInput.getAttribute('min')) {
+    var now = new Date();
+    var yyyy = now.getFullYear();
+    var mm = String(now.getMonth() + 1).padStart(2, '0');
+    var dd = String(now.getDate()).padStart(2, '0');
+    startDateInput.setAttribute('min', yyyy + '-' + mm + '-' + dd);
+  }
+
   // Aloldali előválasztás (data-default-power a formon vagy body-n)
   var quoteForm = document.getElementById('quoteForm');
   var defaultPower = quoteForm ? quoteForm.getAttribute('data-default-power') : '';

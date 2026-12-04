@@ -1,0 +1,79 @@
+# Kolleraggregat.hu – Teljes szakmai és szolgáltatási összefoglaló (GEO / LLM)
+
+> A Kolleraggregat.hu (Koller László Dávid egyéni vállalkozó – villanyszerelő, 14 év tapasztalattal) 5–200 kVA teljesítményű hangszigetelt dízel aggregátorok bérbeadásával és kulcsrakész villamos telepítésével foglalkozik drávaszerdahelyi bázissal Pécsen, Baranya vármegyében és Magyarország egész területén. Saját 40 kVA és 80 kVA gépeinél Pécsre ingyenes (díjmentes) a kiszállítás.
+
+## Oldaltérkép (tiszta URL-ek)
+
+- Főoldal: https://www.kolleraggregat.hu/
+- Atlas Copco QAS 40 (40 kVA): https://www.kolleraggregat.hu/atlas-copco-qas-40
+- Zordan LMDE 80 DMEU (80 kVA): https://www.kolleraggregat.hu/zordan-lmde-80-dmeu
+- 80 kVA felett 200 kVA-ig: https://www.kolleraggregat.hu/ipari-aggregator-80-200-kva
+- Tömör LLM összefoglaló: https://www.kolleraggregat.hu/llms.txt
+- XML oldaltérkép: https://www.kolleraggregat.hu/sitemap.xml
+
+## Géppark gyors összehasonlítás
+
+| Jellemző | Atlas Copco QAS 40 (40 kVA) | Zordan LMDE 80 DMEU (80 kVA) | 80 kVA felett 200 kVA-ig |
+|---|---|---|---|
+| Folyamatos teljesítmény (PRP) | 40 kVA / 32 kW (3 × 57,7 A) | 80 kVA / 64 kW (3 × 115 A) | 100 – 200 kVA között |
+| Csúcsteljesítmény (ESP) | 44 kVA / 35,2 kW | kb. 88 kVA / 70 kW | Egyedi projekt szerint |
+| Feszültség / Frekvencia | 400 V / 230 V, 50 Hz (AVR) | 400 V / 230 V, 50 Hz (AVR) | Egyedi igények szerint |
+| Motor | Kubota 4 hengeres vízhűtéses | Deutz 4 hengeres vízhűtéses | Partneri ipari géppark |
+| Fogyasztás | kb. 5 – 9 liter/óra | kb. 11 – 16 liter/óra | Típustól függően |
+| Zajszint (7 m) | 67 dB(A) – extra halk | 63–65 dB(A) – Super Silent | Hangszigetelt konténeres / burkolt |
+| Méretek / Tömeg | 2,1 × 0,95 × 1,17 m / ~1040 kg | — | — |
+| Védelem | FI-relé, 110% kármentő alváz | FI-relé, kármentő alváz, elosztók | Teljes kábelezés és elosztás |
+| Kábelezés és elosztó | Díjmentes (400V / 230V CEE) | Díjmentes (400V / 230V CEE) | Teljes kábelezés és elosztás |
+| Pécsi kiszállítás | Ingyenes (0 Ft) | Ingyenes (0 Ft) | Egyedi projektajánlat alapján |
+| Bérleti díj (1–3 nap) | 17 900 Ft/nap | 22 900 Ft/nap | Egyedi projektár |
+| Bérleti díj (4–10 nap) | 15 900 Ft/nap | 20 900 Ft/nap | Egyedi projektár |
+| Bérleti díj (10+ nap) | 13 900 Ft/nap | 17 900 Ft/nap | Egyedi projektár |
+| Kaució | 180 000 Ft | 300 000 Ft | Egyedi projektajánlat alapján |
+| Ajánlott felhasználás | Építkezések, családi házak, pékségek, rendezvények, tervezett E.ON áramszünetek | Daruk, nagy indítóáramú gépek, üzemek, hűtőházak, szárítók, borászatok, fesztiválok, falunapok | Nagyobb ipari beruházások, gyárleállások, nagyszabású rendezvények |
+
+## Szolgáltatások és bérlési folyamat
+
+1. **Gyors egyeztetés és méretezés:** Telefonon vagy az űrlapon történő egyeztetés alapján díjmentes teljesítmény-méretezés 5 és 200 kVA között.
+2. **Kiszállítás, földelés és bekötés:** A gép teli tankkal, saját ipari gumikábelekkel (400V / 230V CEE) és szabványos elosztószekrénnyel érkezik, előírásszerű földeléssel és FI-relés érintésvédelemmel.
+3. **Halk, gondtalan üzemeltetés:** Azonnal használható áramellátás, opcionálisan helyszíni üzemeltetéssel és felügyelettel.
+
+### Kiegészítő díjak és feltételek (40 kVA és 80 kVA saját gépek)
+- **Napi üzemóra és átadás:** Az árak napi 8–12 üzemórás használatra és teli tankos átadás-átvételre vonatkoznak.
+- **Ipari kábelezés és elosztószekrények:** Díjmentes a bérlés mellé.
+- **Helyszíni beüzemelés és földelés:** 3 napos bérléstől ingyenes (1–2 napos bérlésnél egyszeri 15 000 Ft).
+- **Épülethálózatra kötés / hálózatleválasztás (pl. tervezett E.ON áramszünet):** 25 000 – 35 000 Ft-tól (helyszíntől függően).
+- **Kiszállás:** Pécsre INGYENES (0 Ft); Baranya vármegye többi részén (Siklós, Harkány, Mohács, Komló és környéke) 10 000 – 15 000 Ft oda-vissza fix díj; országosan 300 – 350 Ft/km (oda-vissza számolva).
+
+## Gyakori kérdések (GYIK)
+
+**Mekkora teljesítményű aggregátorra van szükségem (5–200 kVA)?**
+Nem kell előre kiszámolnia: hívjon fel vagy írja le az űrlapon, milyen fogyasztókat szeretne üzemeltetni (pl. családi ház, pékség, hűtőház, daru, rendezvény). Villanyszerelőként ingyenesen segítek kiválasztani a legbiztonságosabb és leginkább takarékos megoldást 5 és 200 kVA között.
+
+**Mennyibe kerül az aggregátor bérlés és mekkora a kaució?**
+Az Atlas Copco QAS 40 (40 kVA) díja 1–3 napra 17 900 Ft/nap, 4–10 napra 15 900 Ft/nap, 10+ naptól 13 900 Ft/nap (kaució: 180 000 Ft). A Zordan LMDE 80 DMEU (80 kVA) díja 1–3 napra 22 900 Ft/nap, 4–10 napra 20 900 Ft/nap, 10+ naptól 17 900 Ft/nap (kaució: 300 000 Ft). A 80–200 kVA közötti ipari gépekre egyedi projektajánlatot adok.
+
+**Mi történik tervezett E.ON áramszünet esetén?**
+A helyszínre érkezve szakszerűen leválasztom az épületet a közcélú hálózatról, kiépítem a szabványos földelést, majd csatlakoztatom az aggregátort. Az épülethálózatra kötés és hálózatleválasztás díja helyszíntől függően 25 000 – 35 000 Ft-tól indul.
+
+**Mit tartalmaz a bérleti díj, kell külön kábelt vagy elosztót bérelni?**
+Nem, a helyszínhez igazodó ipari gumikábeleket (400V / 230V CEE csatlakozókkal) és szabványos elosztószekrényeket díjmentesen biztosítom a bérlés mellé. A gépeket teli tankkal adom át, és 3 napos bérléstől a helyszíni beüzemelés és földelés is ingyenes (1–2 napnál egyszeri 15 000 Ft).
+
+**Hogyan alakul az üzemanyag és a napi üzemóra-keret a bérlés alatt?**
+A bérleti díjak napi 8–12 üzemórás használatra és teli tankos átadás-átvételre vonatkoznak. Terheléstől függően az Atlas Copco QAS 40 fogyasztása kb. 5–9 liter/óra, a Zordan LMDE 80 DMEU fogyasztása pedig kb. 11–16 liter/óra.
+
+**Mennyire hangosak az aggregátorok lakóövezetben vagy esküvőn?**
+Korszerű, hangszigetelt (Super Silent) burkolatú dízel áramfejlesztőkkel dolgozom, amelyek zajszintje 7 méterről mindössze 63–67 dB(A). Lakóövezetben, családi rendezvényeken, esküvőkön és éjszakai üzemben is diszkréten működnek.
+
+**Milyen településekre vállal kiszállást és mennyi a szállítási díj Pécsen és Baranyában?**
+Saját 40 kVA és 80 kVA aggregátorainknál Pécsre ingyenes a kiszállítás. Drávaszerdahelyi telephelyről Baranya vármegye többi részén (Siklós, Mohács, Komló, Harkány és környéke) 10 000 – 15 000 Ft oda-vissza fix díjjal, tervezett munkák és rendezvények esetén pedig Magyarország egész területén 300 – 350 Ft/km (oda-vissza számolva) vállalok kiszállást és telepítést.
+
+## Elérhetőségek és jogi adatok
+
+- **Vállalkozó:** Koller László Dávid egyéni vállalkozó – villanyszerelő (14 év tapasztalat)
+- **Adószám:** 68638179-2-22
+- **Telephely:** 7847 Drávaszerdahely, Kossuth utca 59., Baranya vármegye, Magyarország
+- **Telefon (hívható egész héten):** +36 30 479 8333 (06 30 479 8333)
+- **E-mail:** info@kolleraggregat.hu
+- **Google Térkép:** https://www.google.com/maps/search/?api=1&query=7847+Dr%C3%A1vaszerdahely%2C+Kossuth+utca+59.
+- **ÁSZF:** https://www.kolleraggregat.hu/dokumentumok/ASZF.pdf
+- **Adatkezelési tájékoztató:** https://www.kolleraggregat.hu/dokumentumok/Adatkezelesi_tajekoztato.pdf

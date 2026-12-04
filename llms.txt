@@ -5,9 +5,9 @@
 ## Főoldal és géppark aloldalak
 
 - [Főoldal – Aggregátor bérlés Pécs, Baranya és országosan](https://www.kolleraggregat.hu/): Áttekintés az aggregátor bérlésről (5–200 kVA), 14 év villanyszerelői tapasztalattal, Pécsre ingyenes kiszállítással, ártáblázattal, gyakori kérdésekkel és ajánlatkérő űrlappal.
-- [Atlas Copco QAS 40 (40 kVA) aggregátor bérlés Pécs, Baranya](https://www.kolleraggregat.hu/atlas-copco-qas-40.html): Saját tulajdonú 40 kVA / 32 kW (3 × 57,7 A) hangszigetelt Kubota motoros dízel aggregátor bérlése Pécsre ingyenes kiszállítással, 13 900 Ft/nap-tól, 67 dB(A) zajszinttel.
-- [Zordan LMDE 80 DMEU (80 kVA) aggregátor bérlés Pécs, Baranya](https://www.kolleraggregat.hu/zordan-lmde-80-dmeu.html): Saját tulajdonú 80 kVA / 64 kW (3 × 115 A) Super Silent Deutz motoros ipari dízel aggregátor bérlése Pécsre ingyenes kiszállítással, 17 900 Ft/nap-tól, 63–65 dB(A) zajszinttel.
-- [80 kVA felett 200 kVA-ig ipari aggregátor bérlés Pécs, Baranya és országosan](https://www.kolleraggregat.hu/ipari-aggregator-80-200-kva.html): 100–200 kVA teljesítményű hangszigetelt konténeres/burkolt ipari egységek partneri gépparkból, teljes kábelezéssel és opcionális helyszíni felügyelettel, egyedi projektajánlat alapján.
+- [Atlas Copco QAS 40 (40 kVA) aggregátor bérlés Pécs, Baranya](https://www.kolleraggregat.hu/atlas-copco-qas-40): Saját tulajdonú 40 kVA / 32 kW (3 × 57,7 A) hangszigetelt Kubota motoros dízel aggregátor bérlése Pécsre ingyenes kiszállítással, 13 900 Ft/nap-tól, 67 dB(A) zajszinttel.
+- [Zordan LMDE 80 DMEU (80 kVA) aggregátor bérlés Pécs, Baranya](https://www.kolleraggregat.hu/zordan-lmde-80-dmeu): Saját tulajdonú 80 kVA / 64 kW (3 × 115 A) Super Silent Deutz motoros ipari dízel aggregátor bérlése Pécsre ingyenes kiszállítással, 17 900 Ft/nap-tól, 63–65 dB(A) zajszinttel.
+- [80 kVA felett 200 kVA-ig ipari aggregátor bérlés Pécs, Baranya és országosan](https://www.kolleraggregat.hu/ipari-aggregator-80-200-kva): 100–200 kVA teljesítményű hangszigetelt konténeres/burkolt ipari egységek partneri gépparkból, teljes kábelezéssel és opcionális helyszíni felügyelettel, egyedi projektajánlat alapján.
 
 ## Géppark és bérleti díjak (Ft/nap)
 
@@ -49,4 +49,4 @@
 - **Telefon (hívható egész héten):** +36 30 479 8333 (06 30 479 8333)
 - **E-mail:** info@kolleraggregat.hu
 - **Weboldal:** https://www.kolleraggregat.hu/
-- **Dokumentumok:** [ÁSZF](https://www.kolleraggregat.hu/dokumentumok/ASZF.pdf), [Adatkezelési tájékoztató](https://www.kolleraggregat.hu/dokumentumok/Adatkezelesi_tajekoztato.pdf)
+- **Dokumentumok:** [ÁSZF](https://www.kolleraggregat.hu/dokumentumok/ASZF.pdf), [Adatkezelési tájékoztató](https://www.kolleraggregat.hu/dokumentumok/Adatkezelesi_tajekoztato.pdf), [Részletes LLM-összefoglaló (llms-full.txt)](https://www.kolleraggregat.hu/llms-full.txt)

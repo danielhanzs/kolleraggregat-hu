@@ -27,11 +27,14 @@
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
   <link rel="manifest" href="site.webmanifest" />
-  <link rel="preload" as="image" href="kepek/hero-kolleraggregat-800w.jpg"
-    imagesrcset="kepek/hero-kolleraggregat-480w.jpg 480w, kepek/hero-kolleraggregat-800w.jpg 800w, kepek/hero-kolleraggregat-1200w.jpg 1200w"
+  <link rel="alternate" type="text/plain" title="LLM összefoglaló" href="/llms.txt" />
+  <link rel="preload" as="image" type="image/webp" href="kepek/hero-kolleraggregat-800w.webp"
+    imagesrcset="kepek/hero-kolleraggregat-480w.webp 480w, kepek/hero-kolleraggregat-800w.webp 800w, kepek/hero-kolleraggregat-1200w.webp 1200w"
     imagesizes="(min-width: 960px) 440px, (min-width: 768px) calc(100vw - 48px), calc(100vw - 28px)"
     fetchpriority="high" />
-  <link rel="stylesheet" href="styles.css?v=20261204" />
+  <style>*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}:root{--bg-dark:#0f172a;--bg-darker:#020617;--bg-card-dark:#1e293b;--bg-light:#f8fafc;--bg-white:#ffffff;--text-main:#0f172a;--text-muted:#475569;--text-light:#f8fafc;--text-light-muted:#cbd5e1;--amber:#f59e0b;--amber-hover:#fbbf24;--amber-dark:#b45309;--amber-soft:#fef3c7;--border-light:#e2e8f0;--border-dark:#334155;--radius:14px;}html{scroll-behavior:smooth;scroll-padding-top:118px;-webkit-text-size-adjust:100%;overflow-x:clip;}@media (min-width:640px){html{scroll-padding-top:76px;}}body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background-color:var(--bg-light);color:var(--text-main);line-height:1.55;overflow-x:clip;width:100%;}@media (min-width:768px){body{padding-bottom:0;}}section[id],div[id]{scroll-margin-top:118px;}@media (min-width:640px){section[id],div[id]{scroll-margin-top:76px;}}img,svg{display:block;max-width:100%;}a{text-decoration:none;color:inherit;}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--amber-dark);outline-offset:2px;border-radius:4px;}.site-header :focus-visible,.hero :focus-visible,.section-dark :focus-visible,.site-footer :focus-visible{outline-color:var(--amber);}.skip-link{position:fixed;top:-120px;left:14px;z-index:100;padding:10px 16px;background-color:var(--amber);color:var(--bg-dark);font-size:14px;font-weight:800;border-radius:10px;box-shadow:0 6px 18px rgba(2,6,23,0.35);transition:top 0.15s ease;}.skip-link:focus{top:12px;}.container{width:100%;max-width:1120px;margin:0 auto;padding:0 14px;min-width:0;}@media (min-width:768px){.container{padding:0 24px;}}.site-header{position:sticky;top:0;z-index:40;background-color:rgba(15,23,42,0.97);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--border-dark);color:var(--text-light);width:100%;}.header-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;padding-top:8px;padding-bottom:8px;}.brand{display:flex;align-items:center;gap:8px;min-width:0;flex:1 1 calc(100% - 54px);}.brand-badge{width:34px;height:34px;border-radius:9px;background-color:var(--amber);color:var(--bg-dark);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:17px;flex-shrink:0;}.brand-text{min-width:0;}.brand-title{font-weight:800;font-size:14px;letter-spacing:0.02em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}@media (min-width:400px){.brand-title{font-size:15px;}}.brand-title span{color:var(--amber);}.brand-sub{font-size:11px;color:var(--text-light-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}.mobile-menu-btn{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:9px;background-color:rgba(30,41,59,0.9);border:1px solid #475569;color:var(--text-light);cursor:pointer;flex-shrink:0;padding:0;transition:border-color 0.15s ease,color 0.15s ease;}.mobile-menu-btn:hover,.mobile-menu-btn[aria-expanded="true"]{border-color:var(--amber);color:var(--amber);}.desktop-nav{display:none;}.header-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%;flex:1 1 100%;padding-top:8px;border-top:1px solid rgba(51,65,85,0.75);}.header-actions .btn{width:100%;min-height:40px;padding:8px 10px;font-size:13px;}.mobile-nav{display:none;width:100%;flex:1 1 100%;flex-direction:column;gap:4px;padding-top:8px;border-top:1px solid rgba(51,65,85,0.75);}.mobile-nav.is-open{display:flex;}.mobile-nav a{display:block;padding:10px 12px;border-radius:9px;font-size:14px;font-weight:600;color:var(--text-light-muted);background-color:rgba(30,41,59,0.55);}.mobile-nav a:hover,.mobile-nav a:active{color:var(--amber);background-color:rgba(30,41,59,0.95);}@media (min-width:640px){.header-inner{flex-wrap:nowrap;min-height:62px;}.brand{flex:1 1 auto;}.header-actions{display:flex;align-items:center;gap:8px;width:auto;flex:0 0 auto;padding-top:0;border-top:none;}.header-actions .btn{width:auto;min-height:38px;padding:7px 12px;font-size:12px;}.mobile-menu-btn{order:3;}.mobile-nav{position:absolute;top:100%;left:0;right:0;background-color:rgba(15,23,42,0.98);border-bottom:1px solid var(--border-dark);padding:10px 16px 14px;box-shadow:0 12px 24px rgba(2,6,23,0.45);}}@media (min-width:1024px){.mobile-menu-btn,.mobile-nav,.mobile-nav.is-open{display:none;}.desktop-nav{display:flex;align-items:center;gap:18px;font-size:14px;font-weight:600;color:var(--text-light-muted);flex-shrink:0;}.desktop-nav a:hover{color:var(--amber);}}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:11px 16px;border-radius:11px;font-weight:700;font-size:14px;line-height:1.25;cursor:pointer;border:none;text-align:center;max-width:100%;transition:background-color 0.15s ease,transform 0.1s ease;}@media (min-width:768px){.btn{min-height:48px;padding:12px 20px;font-size:15px;}}.btn:active{transform:scale(0.99);}.btn-sm{min-height:38px;padding:7px 11px;font-size:12px;border-radius:9px;white-space:nowrap;}.btn-amber{background:linear-gradient(180deg,#fbbf24 0%,#f59e0b 100%);color:var(--bg-dark);box-shadow:0 4px 14px rgba(245,158,11,0.26);}.btn-amber:hover{background:linear-gradient(180deg,#fcd34d 0%,#fbbf24 100%);box-shadow:0 6px 18px rgba(245,158,11,0.36);}.btn-dark{background-color:var(--bg-dark);color:var(--text-light);}.btn-dark:hover{background-color:#1e293b;}.btn-outline-light{background-color:rgba(30,41,59,0.9);color:var(--text-light);border:1px solid #475569;}.btn-outline-light:hover{border-color:var(--amber);color:var(--amber);}.btn-outline-dark{background-color:var(--bg-white);color:var(--text-main);border:1.5px solid #cbd5e1;}.btn-outline-dark:hover{border-color:var(--bg-dark);background-color:#f1f5f9;}.btn-full{width:100%;}.breadcrumbs{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:13px;color:var(--text-light-muted);margin-bottom:14px;}.breadcrumbs a{color:var(--amber);font-weight:600;}.breadcrumbs a:hover{text-decoration:underline;}.breadcrumbs span[aria-hidden="true"]{opacity:0.6;}.hero{background:radial-gradient(circle at 82% 18%,rgba(245,158,11,0.16),transparent 44%),radial-gradient(circle at 12% 88%,rgba(56,189,248,0.08),transparent 40%),linear-gradient(180deg,#0f172a 0%,#0b1220 100%);color:var(--text-light);padding:28px 0 40px;border-bottom:4px solid var(--amber);overflow-x:clip;}@media (min-width:768px){.hero{padding:60px 0 68px;}}.hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-items:center;}@media (min-width:960px){.hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,0.85fr);gap:40px;}}.pill-badge{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;background-color:rgba(245,158,11,0.14);border:1px solid rgba(245,158,11,0.38);color:#fcd34d;font-size:11px;font-weight:700;margin-bottom:14px;max-width:100%;}@media (min-width:400px){.pill-badge{font-size:12px;}}.dot-pulse{width:8px;height:8px;border-radius:50%;background-color:var(--amber);flex-shrink:0;box-shadow:0 0 0 0 rgba(245,158,11,0.65);animation:pulseDot 2.2s infinite;}@keyframes pulseDot{0%{box-shadow:0 0 0 0 rgba(245,158,11,0.65);}70%{box-shadow:0 0 0 8px rgba(245,158,11,0);}100%{box-shadow:0 0 0 0 rgba(245,158,11,0);}}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}.dot-pulse{animation:none;}*,*::before,*::after{transition-duration:0.01ms !important;animation-duration:0.01ms !important;animation-iteration-count:1 !important;}}.trust-strip{background-color:var(--bg-white);border-bottom:1px solid var(--border-light);padding:14px 0;}.trust-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px;}@media (min-width:768px){.trust-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;}}.trust-item{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--text-main);min-width:0;}.trust-check{width:22px;height:22px;border-radius:999px;background-color:var(--amber-soft);color:var(--amber-dark);display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:900;flex-shrink:0;}.hero h1{font-size:26px;line-height:1.16;font-weight:900;letter-spacing:-0.01em;margin-bottom:14px;overflow-wrap:break-word;}@media (min-width:400px){.hero h1{font-size:30px;}}@media (min-width:768px){.hero h1{font-size:42px;}}.hero h1 span{color:var(--amber);}.hero-lead{font-size:15px;color:var(--text-light-muted);margin-bottom:20px;max-width:620px;}@media (min-width:768px){.hero-lead{font-size:18px;}}.hero-cta-group{display:flex;flex-direction:column;gap:10px;margin-bottom:24px;}.hero-cta-group .btn{width:100%;}@media (min-width:560px){.hero-cta-group{flex-direction:row;flex-wrap:wrap;}.hero-cta-group .btn{width:auto;}}.hero-stats{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding-top:18px;border-top:1px solid var(--border-dark);}@media (min-width:480px){.hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;}}.stat-box{background-color:rgba(30,41,59,0.7);border:1px solid var(--border-dark);border-radius:10px;padding:10px 11px;min-width:0;overflow-wrap:break-word;}.stat-num{font-size:16px;font-weight:900;color:var(--amber);line-height:1.2;}@media (min-width:768px){.stat-num{font-size:21px;}}.stat-label{font-size:12px;color:var(--text-light-muted);margin-top:2px;}.media-frame{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--border-dark);background-color:var(--bg-darker);box-shadow:0 12px 26px rgba(2,6,23,0.35);min-width:0;}.media-frame picture{display:block;width:100%;}.media-frame img{width:100%;aspect-ratio:16 / 10;height:auto;object-fit:cover;}.media-frame--4x3 img{aspect-ratio:4 / 3;}.media-caption{padding:11px 13px;background-color:var(--bg-card-dark);font-size:13px;color:var(--text-light-muted);border-top:1px solid var(--border-dark);}.media-caption strong{color:var(--amber);}</style>
+  <link rel="preload" as="style" href="styles.min.css?v=20261204c" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="styles.min.css?v=20261204c" /></noscript>
 
   <!-- Open Graph / közösségi megosztás -->
   <meta property="og:type" content="website" />
@@ -42,10 +45,11 @@
   <meta property="og:description"
     content="Hangszigetelt aggregátor bérlés Pécsre ingyenes kiszállítással, 14 év villanyszerelői tapasztalattal 5–200 kVA-ig, 13 900 Ft/nap-tól. Díjmentes kábel és elosztó, Baranya és országos kiszállás." />
   <meta property="og:image" content="https://www.kolleraggregat.hu/kepek/hero-kolleraggregat-1200w.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="670" />
   <meta property="og:image:alt"
-    content="Hangszigetelt dízel aggregátor szakszerű kültéri elosztószekrénnyel és földeléssel telepítve" />
+    content="Hangszigetelt 40 kVA dízel aggregátor bérlés Pécs és Baranya területén, kültéri elosztószekrénnyel és földeléssel telepítve" />
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image" />
@@ -53,6 +57,8 @@
   <meta name="twitter:description"
     content="Aggregátor bérlés Pécsre ingyenes kiszállítással, 14 év villanyszerelői tapasztalattal 5–200 kVA-ig (13 900 Ft/nap-tól). Baranya és országos telepítés." />
   <meta name="twitter:image" content="https://www.kolleraggregat.hu/kepek/hero-kolleraggregat-1200w.jpg" />
+  <meta name="twitter:image:alt"
+    content="Hangszigetelt 40 kVA dízel aggregátor bérlés Pécs és Baranya területén, kültéri elosztószekrénnyel és földeléssel telepítve" />
 
   <!-- Strukturált adatok (Schema.org JSON-LD) -->
   <script type="application/ld+json">
@@ -85,6 +91,10 @@
           },
           "breadcrumb": {
             "@id": "https://www.kolleraggregat.hu/#breadcrumb"
+          },
+          "speakable": {
+            "@type": "SpeakableSpecification",
+            "cssSelector": [".hero h1", ".hero-lead", ".geo-summary p"]
           }
         },
         {
@@ -186,7 +196,13 @@
               {
                 "@type": "Offer",
                 "name": "Atlas Copco QAS 40 (40 kVA) hangszigetelt aggregátor bérlés",
-                "url": "https://www.kolleraggregat.hu/atlas-copco-qas-40.html",
+                "description": "40 kVA hangszigetelt dízel aggregátor bérlés Pécsre ingyenes kiszállítással, díjmentes ipari kábelezéssel és elosztószekrénnyel.",
+                "url": "https://www.kolleraggregat.hu/atlas-copco-qas-40",
+                "eligibleRegion": [
+                  { "@type": "City", "name": "Pécs" },
+                  { "@type": "AdministrativeArea", "name": "Baranya vármegye" },
+                  { "@type": "Country", "name": "Magyarország" }
+                ],
                 "priceCurrency": "HUF",
                 "priceSpecification": {
                   "@type": "UnitPriceSpecification",
@@ -198,13 +214,20 @@
                 "itemOffered": {
                   "@type": "Service",
                   "name": "40 kVA hangszigetelt dízel aggregátor bérlés és telepítés",
-                  "url": "https://www.kolleraggregat.hu/atlas-copco-qas-40.html"
+                  "url": "https://www.kolleraggregat.hu/atlas-copco-qas-40",
+                  "termsOfService": "https://www.kolleraggregat.hu/dokumentumok/ASZF.pdf"
                 }
               },
               {
                 "@type": "Offer",
                 "name": "Zordan LMDE 80 DMEU (80 kVA) Super Silent aggregátor bérlés",
-                "url": "https://www.kolleraggregat.hu/zordan-lmde-80-dmeu.html",
+                "description": "80 kVA Super Silent ipari dízel aggregátor bérlés Pécsre ingyenes kiszállítással, díjmentes ipari kábelezéssel és elosztókkal.",
+                "url": "https://www.kolleraggregat.hu/zordan-lmde-80-dmeu",
+                "eligibleRegion": [
+                  { "@type": "City", "name": "Pécs" },
+                  { "@type": "AdministrativeArea", "name": "Baranya vármegye" },
+                  { "@type": "Country", "name": "Magyarország" }
+                ],
                 "priceCurrency": "HUF",
                 "priceSpecification": {
                   "@type": "UnitPriceSpecification",
@@ -216,21 +239,54 @@
                 "itemOffered": {
                   "@type": "Service",
                   "name": "80 kVA hangszigetelt ipari dízel aggregátor bérlés és telepítés",
-                  "url": "https://www.kolleraggregat.hu/zordan-lmde-80-dmeu.html"
+                  "url": "https://www.kolleraggregat.hu/zordan-lmde-80-dmeu",
+                  "termsOfService": "https://www.kolleraggregat.hu/dokumentumok/ASZF.pdf"
                 }
               },
               {
                 "@type": "Offer",
                 "name": "80–200 kVA ipari aggregátor bérlés és telepítés",
-                "url": "https://www.kolleraggregat.hu/ipari-aggregator-80-200-kva.html",
+                "url": "https://www.kolleraggregat.hu/ipari-aggregator-80-200-kva",
+                "eligibleRegion": [
+                  { "@type": "City", "name": "Pécs" },
+                  { "@type": "AdministrativeArea", "name": "Baranya vármegye" },
+                  { "@type": "Country", "name": "Magyarország" }
+                ],
                 "itemOffered": {
                   "@type": "Service",
                   "name": "Nagy teljesítményű 80–200 kVA ipari aggregátor bérlés, kábelezés és helyszíni felügyelet",
-                  "url": "https://www.kolleraggregat.hu/ipari-aggregator-80-200-kva.html"
+                  "url": "https://www.kolleraggregat.hu/ipari-aggregator-80-200-kva",
+                  "termsOfService": "https://www.kolleraggregat.hu/dokumentumok/ASZF.pdf"
                 }
               }
             ]
           }
+        },
+        {
+          "@type": "HowTo",
+          "@id": "https://www.kolleraggregat.hu/#howto",
+          "name": "Hogyan működik az aggregátor bérlés a Kolleraggregat.hu-nál?",
+          "inLanguage": "hu-HU",
+          "step": [
+            {
+              "@type": "HowToStep",
+              "position": 1,
+              "name": "Gyors egyeztetés és méretezés",
+              "text": "Telefonon vagy az űrlapon megadja az igényeit, én pedig díjmentesen segítek kiválasztani az ideális teljesítményt (5–200 kVA)."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 2,
+              "name": "Kiszállítás, földelés és bekötés",
+              "text": "A gépet teli tankkal, saját kábelekkel és elosztószekrénnyel a helyszínre szállítom és szabványosan beüzemelem."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 3,
+              "name": "Halk, gondtalan üzemeltetés",
+              "text": "Az áramellátás azonnal használható, igény esetén helyszíni felügyelettel, a bérlés végén pedig elszállítom a rendszert."
+            }
+          ]
         },
         {
           "@type": "FAQPage",
@@ -387,13 +443,18 @@
         </div>
 
         <div class="media-frame">
-          <img src="kepek/hero-kolleraggregat-800w.jpg"
-            srcset="kepek/hero-kolleraggregat-480w.jpg 480w, kepek/hero-kolleraggregat-800w.jpg 800w, kepek/hero-kolleraggregat-1200w.jpg 1200w"
-            sizes="(min-width: 960px) 440px, (min-width: 768px) calc(100vw - 48px), calc(100vw - 28px)"
-            width="1200" height="670"
-            alt="Hangszigetelt 40 kVA dízel aggregátor szakszerű kültéri elosztószekrénnyel és földeléssel telepítve"
-            fetchpriority="high" decoding="async"
-            onerror="this.onerror=null;this.srcset='';this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 800 500%22%3E%3Crect width=%22800%22 height=%22500%22 fill=%22%231e293b%22/%3E%3Crect x=%2290%22 y=%22140%22 width=%22380%22 height=%22220%22 rx=%2212%22 fill=%22%23f59e0b%22/%3E%3Crect x=%2290%22 y=%22140%22 width=%2295%22 height=%22220%22 fill=%22%23334155%22/%3E%3Crect x=%2275%22 y=%22340%22 width=%22410%22 height=%2236%22 rx=%226%22 fill=%22%230f172a%22/%3E%3Crect x=%22540%22 y=%22190%22 width=%22110%22 height=%22160%22 rx=%228%22 fill=%22%23cbd5e1%22/%3E%3Cpath d=%22M470 300 C 500 350, 520 350, 540 310%22 stroke=%22%23020617%22 stroke-width=%2210%22 fill=%22none%22/%3E%3Ctext x=%22400%22 y=%22435%22 font-family=%22sans-serif%22 font-size=%2222%22 font-weight=%22bold%22 fill=%22%23f8fafc%22 text-anchor=%22middle%22%3EKOLLERAGGREGAT.HU %E2%80%A2 Kulcsrak%C3%A9sz telep%C3%ADt%C3%A9s%3C/text%3E%3C/svg%3E';" />
+          <picture>
+            <source type="image/webp"
+              srcset="kepek/hero-kolleraggregat-480w.webp 480w, kepek/hero-kolleraggregat-800w.webp 800w, kepek/hero-kolleraggregat-1200w.webp 1200w"
+              sizes="(min-width: 960px) 440px, (min-width: 768px) calc(100vw - 48px), calc(100vw - 28px)" />
+            <img src="kepek/hero-kolleraggregat-800w.jpg"
+              srcset="kepek/hero-kolleraggregat-480w.jpg 480w, kepek/hero-kolleraggregat-800w.jpg 800w, kepek/hero-kolleraggregat-1200w.jpg 1200w"
+              sizes="(min-width: 960px) 440px, (min-width: 768px) calc(100vw - 48px), calc(100vw - 28px)"
+              width="1200" height="670"
+              alt="Hangszigetelt 40 kVA dízel aggregátor bérlés Pécs és Baranya területén, kültéri elosztószekrénnyel és földeléssel telepítve"
+              fetchpriority="high" decoding="async"
+              onerror="this.onerror=null;this.srcset='';this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 800 500%22%3E%3Crect width=%22800%22 height=%22500%22 fill=%22%231e293b%22/%3E%3Crect x=%2290%22 y=%22140%22 width=%22380%22 height=%22220%22 rx=%2212%22 fill=%22%23f59e0b%22/%3E%3Crect x=%2290%22 y=%22140%22 width=%2295%22 height=%22220%22 fill=%22%23334155%22/%3E%3Crect x=%2275%22 y=%22340%22 width=%22410%22 height=%2236%22 rx=%226%22 fill=%22%230f172a%22/%3E%3Crect x=%22540%22 y=%22190%22 width=%22110%22 height=%22160%22 rx=%228%22 fill=%22%23cbd5e1%22/%3E%3Cpath d=%22M470 300 C 500 350, 520 350, 540 310%22 stroke=%22%23020617%22 stroke-width=%2210%22 fill=%22none%22/%3E%3Ctext x=%22400%22 y=%22435%22 font-family=%22sans-serif%22 font-size=%2222%22 font-weight=%22bold%22 fill=%22%23f8fafc%22 text-anchor=%22middle%22%3EKOLLERAGGREGAT.HU %E2%80%A2 Kulcsrak%C3%A9sz telep%C3%ADt%C3%A9s%3C/text%3E%3C/svg%3E';" />
+          </picture>
           <div class="media-caption">
             <strong>Komplett kivitelezés:</strong> Hangszigetelt áramfejlesztő + kültéri elosztószekrény + szabványos
             földelés egy kézből.
@@ -473,20 +534,26 @@
 
         <div class="grid-cards grid-cards-3">
           <!-- 1. Atlas Copco QAS 40 -->
-          <article class="machine-card" data-card-href="atlas-copco-qas-40.html">
-            <a href="atlas-copco-qas-40.html" class="machine-img-wrap"
+          <article class="machine-card" data-card-href="atlas-copco-qas-40">
+            <a href="atlas-copco-qas-40" class="machine-img-wrap"
               aria-label="Atlas Copco QAS 40 részletes adatlap megnyitása">
               <span class="machine-badge">40 kVA • Saját gép</span>
-              <img src="kepek/atlas-copco-qas40-720w.jpg"
-                srcset="kepek/atlas-copco-qas40-400w.jpg 400w, kepek/atlas-copco-qas40-720w.jpg 720w, kepek/atlas-copco-qas40-1080w.jpg 1080w"
-                sizes="(min-width: 1024px) 344px, (min-width: 768px) calc((100vw - 68px) / 2), calc(100vw - 28px)"
-                width="1080" height="806"
-                alt="Atlas Copco QAS 40 hangszigetelt dízel aggregátor ipari kábelekkel" loading="lazy" decoding="async"
-                onerror="this.onerror=null;this.srcset='';this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 420%22%3E%3Crect width=%22640%22 height=%22420%22 fill=%22%23e2e8f0%22/%3E%3Crect x=%2280%22 y=%2295%22 width=%22480%22 height=%22220%22 rx=%2210%22 fill=%22%23f59e0b%22/%3E%3Crect x=%2280%22 y=%2295%22 width=%22120%22 height=%22220%22 fill=%22%23334155%22/%3E%3Crect x=%2265%22 y=%22300%22 width=%22510%22 height=%2238%22 rx=%226%22 fill=%22%231e293b%22/%3E%3Ctext x=%22320%22 y=%22385%22 font-family=%22sans-serif%22 font-size=%2220%22 font-weight=%22bold%22 fill=%22%230f172a%22 text-anchor=%22middle%22%3EAtlas Copco QAS 40 (40 kVA)%3C/text%3E%3C/svg%3E';" />
+              <picture>
+                <source type="image/webp"
+                  srcset="kepek/atlas-copco-qas40-400w.webp 400w, kepek/atlas-copco-qas40-720w.webp 720w, kepek/atlas-copco-qas40-1080w.webp 1080w"
+                  sizes="(min-width: 1024px) 344px, (min-width: 768px) calc((100vw - 68px) / 2), calc(100vw - 28px)" />
+                <img src="kepek/atlas-copco-qas40-720w.jpg"
+                  srcset="kepek/atlas-copco-qas40-400w.jpg 400w, kepek/atlas-copco-qas40-720w.jpg 720w, kepek/atlas-copco-qas40-1080w.jpg 1080w"
+                  sizes="(min-width: 1024px) 344px, (min-width: 768px) calc((100vw - 68px) / 2), calc(100vw - 28px)"
+                  width="1080" height="806"
+                  alt="Atlas Copco QAS 40 (40 kVA) hangszigetelt dízel aggregátor bérlés Pécs és Baranya területén ipari kábelekkel"
+                  loading="lazy" decoding="async"
+                  onerror="this.onerror=null;this.srcset='';this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 420%22%3E%3Crect width=%22640%22 height=%22420%22 fill=%22%23e2e8f0%22/%3E%3Crect x=%2280%22 y=%2295%22 width=%22480%22 height=%22220%22 rx=%2210%22 fill=%22%23f59e0b%22/%3E%3Crect x=%2280%22 y=%2295%22 width=%22120%22 height=%22220%22 fill=%22%23334155%22/%3E%3Crect x=%2265%22 y=%22300%22 width=%22510%22 height=%2238%22 rx=%226%22 fill=%22%231e293b%22/%3E%3Ctext x=%22320%22 y=%22385%22 font-family=%22sans-serif%22 font-size=%2220%22 font-weight=%22bold%22 fill=%22%230f172a%22 text-anchor=%22middle%22%3EAtlas Copco QAS 40 (40 kVA)%3C/text%3E%3C/svg%3E';" />
+              </picture>
             </a>
             <div class="machine-body">
               <h3 class="machine-title">
-                <a href="atlas-copco-qas-40.html" class="machine-card-link">Atlas Copco QAS 40</a>
+                <a href="atlas-copco-qas-40" class="machine-card-link">Atlas Copco QAS 40</a>
               </h3>
               <p class="machine-sub">
                 Prémium kategóriás, rendkívül halk és takarékos áramfejlesztő építkezésekhez, családi házakhoz,
@@ -502,7 +569,7 @@
                 <li><span>Méretek / Tömeg:</span><strong>2,1 × 0,95 × 1,17 m / ~1040 kg</strong></li>
                 <li><span>Védelem:</span><strong>FI-relé, 110% kármentő alváz</strong></li>
               </ul>
-              <a href="atlas-copco-qas-40.html" class="machine-detail-hint">Részletek →</a>
+              <a href="atlas-copco-qas-40" class="machine-detail-hint">Részletek →</a>
               <div class="machine-price-row">
                 <span>Bérleti díj (10+ nap):</span>
                 <strong>13 900 Ft/nap-tól</strong>
@@ -513,20 +580,26 @@
           </article>
 
           <!-- 2. Zordan LMDE 80 DMEU -->
-          <article class="machine-card featured" data-card-href="zordan-lmde-80-dmeu.html">
-            <a href="zordan-lmde-80-dmeu.html" class="machine-img-wrap"
+          <article class="machine-card featured" data-card-href="zordan-lmde-80-dmeu">
+            <a href="zordan-lmde-80-dmeu" class="machine-img-wrap"
               aria-label="Zordan LMDE 80 DMEU részletes adatlap megnyitása">
               <span class="machine-badge">80 kVA • Super Silent</span>
-              <img src="kepek/zordan-lmde80-dmeu-720w.jpg"
-                srcset="kepek/zordan-lmde80-dmeu-400w.jpg 400w, kepek/zordan-lmde80-dmeu-720w.jpg 720w, kepek/zordan-lmde80-dmeu-1080w.jpg 1080w"
-                sizes="(min-width: 1024px) 344px, (min-width: 768px) calc((100vw - 68px) / 2), calc(100vw - 28px)"
-                width="1080" height="806"
-                alt="Zordan LMDE 80 DMEU 80 kVA hangszigetelt ipari dízel aggregátor" loading="lazy" decoding="async"
-                onerror="this.onerror=null;this.srcset='';this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 420%22%3E%3Crect width=%22640%22 height=%22420%22 fill=%22%23e2e8f0%22/%3E%3Crect x=%2285%22 y=%2270%22 width=%2295%22 height=%22230%22 fill=%22%230f172a%22/%3E%3Crect x=%22110%22 y=%22105%22 width=%22430%22 height=%22195%22 rx=%228%22 fill=%22%23ffffff%22 stroke=%22%23cbd5e1%22 stroke-width=%222%22/%3E%3Crect x=%22105%22 y=%22295%22 width=%22440%22 height=%2248%22 rx=%226%22 fill=%22%230f172a%22/%3E%3Ctext x=%22320%22 y=%22385%22 font-family=%22sans-serif%22 font-size=%2220%22 font-weight=%22bold%22 fill=%22%230f172a%22 text-anchor=%22middle%22%3EZordan LMDE 80 DMEU (80 kVA)%3C/text%3E%3C/svg%3E';" />
+              <picture>
+                <source type="image/webp"
+                  srcset="kepek/zordan-lmde80-dmeu-400w.webp 400w, kepek/zordan-lmde80-dmeu-720w.webp 720w, kepek/zordan-lmde80-dmeu-1080w.webp 1080w"
+                  sizes="(min-width: 1024px) 344px, (min-width: 768px) calc((100vw - 68px) / 2), calc(100vw - 28px)" />
+                <img src="kepek/zordan-lmde80-dmeu-720w.jpg"
+                  srcset="kepek/zordan-lmde80-dmeu-400w.jpg 400w, kepek/zordan-lmde80-dmeu-720w.jpg 720w, kepek/zordan-lmde80-dmeu-1080w.jpg 1080w"
+                  sizes="(min-width: 1024px) 344px, (min-width: 768px) calc((100vw - 68px) / 2), calc(100vw - 28px)"
+                  width="1080" height="806"
+                  alt="Zordan LMDE 80 DMEU (80 kVA) Super Silent ipari dízel aggregátor bérlés Pécs és Baranya területén"
+                  loading="lazy" decoding="async"
+                  onerror="this.onerror=null;this.srcset='';this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 420%22%3E%3Crect width=%22640%22 height=%22420%22 fill=%22%23e2e8f0%22/%3E%3Crect x=%2285%22 y=%2270%22 width=%2295%22 height=%22230%22 fill=%22%230f172a%22/%3E%3Crect x=%22110%22 y=%22105%22 width=%22430%22 height=%22195%22 rx=%228%22 fill=%22%23ffffff%22 stroke=%22%23cbd5e1%22 stroke-width=%222%22/%3E%3Crect x=%22105%22 y=%22295%22 width=%22440%22 height=%2248%22 rx=%226%22 fill=%22%230f172a%22/%3E%3Ctext x=%22320%22 y=%22385%22 font-family=%22sans-serif%22 font-size=%2220%22 font-weight=%22bold%22 fill=%22%230f172a%22 text-anchor=%22middle%22%3EZordan LMDE 80 DMEU (80 kVA)%3C/text%3E%3C/svg%3E';" />
+              </picture>
             </a>
             <div class="machine-body">
               <h3 class="machine-title">
-                <a href="zordan-lmde-80-dmeu.html" class="machine-card-link">Zordan LMDE 80 DMEU</a>
+                <a href="zordan-lmde-80-dmeu" class="machine-card-link">Zordan LMDE 80 DMEU</a>
               </h3>
               <p class="machine-sub">
                 Nagy teljesítményű, ipari kivitelű, Super Silent hangszigetelt olasz áramfejlesztő darukhoz, üzemekhez,
@@ -542,7 +615,7 @@
                 <li><span>Kialakítás:</span><strong>Nagy indítóáramú gépekhez</strong></li>
                 <li><span>Védelem:</span><strong>FI-relé, kármentő alváz, elosztók</strong></li>
               </ul>
-              <a href="zordan-lmde-80-dmeu.html" class="machine-detail-hint">Részletek →</a>
+              <a href="zordan-lmde-80-dmeu" class="machine-detail-hint">Részletek →</a>
               <div class="machine-price-row">
                 <span>Bérleti díj (10+ nap):</span>
                 <strong>17 900 Ft/nap-tól</strong>
@@ -553,21 +626,26 @@
           </article>
 
           <!-- 3. 80–200 kVA Partneri háttér -->
-          <article class="machine-card" data-card-href="ipari-aggregator-80-200-kva.html">
-            <a href="ipari-aggregator-80-200-kva.html" class="machine-img-wrap"
+          <article class="machine-card" data-card-href="ipari-aggregator-80-200-kva">
+            <a href="ipari-aggregator-80-200-kva" class="machine-img-wrap"
               aria-label="80 kVA felett 200 kVA-ig ipari aggregátor részletes adatlap megnyitása">
               <span class="machine-badge">80–200 kVA • Partneri háttér</span>
-              <img src="kepek/partner-200kva-720w.jpg"
-                srcset="kepek/partner-200kva-400w.jpg 400w, kepek/partner-200kva-720w.jpg 720w, kepek/partner-200kva-1080w.jpg 1080w"
-                sizes="(min-width: 1024px) 344px, (min-width: 768px) calc((100vw - 68px) / 2), calc(100vw - 28px)"
-                width="1080" height="603"
-                alt="Nagy teljesítményű 200 kVA ipari aggregátor rozsdamentes elosztószekrénnyel" loading="lazy"
-                decoding="async"
-                onerror="this.onerror=null;this.srcset='';this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 420%22%3E%3Crect width=%22640%22 height=%22420%22 fill=%22%23e2e8f0%22/%3E%3Crect x=%22110%22 y=%2295%22 width=%22420%22 height=%22200%22 rx=%228%22 fill=%22%23f8fafc%22 stroke=%22%2394a3b8%22 stroke-width=%222%22/%3E%3Crect x=%22100%22 y=%22285%22 width=%22440%22 height=%2245%22 rx=%226%22 fill=%22%23334155%22/%3E%3Ctext x=%22320%22 y=%22385%22 font-family=%22sans-serif%22 font-size=%2220%22 font-weight=%22bold%22 fill=%22%230f172a%22 text-anchor=%22middle%22%3EIpari egys%C3%A9gek 200 kVA-ig%3C/text%3E%3C/svg%3E';" />
+              <picture>
+                <source type="image/webp"
+                  srcset="kepek/partner-200kva-400w.webp 400w, kepek/partner-200kva-720w.webp 720w, kepek/partner-200kva-1080w.webp 1080w"
+                  sizes="(min-width: 1024px) 344px, (min-width: 768px) calc((100vw - 68px) / 2), calc(100vw - 28px)" />
+                <img src="kepek/partner-200kva-720w.jpg"
+                  srcset="kepek/partner-200kva-400w.jpg 400w, kepek/partner-200kva-720w.jpg 720w, kepek/partner-200kva-1080w.jpg 1080w"
+                  sizes="(min-width: 1024px) 344px, (min-width: 768px) calc((100vw - 68px) / 2), calc(100vw - 28px)"
+                  width="1080" height="603"
+                  alt="Nagy teljesítményű 80–200 kVA ipari aggregátor bérlés Pécs, Baranya és országos kivitelezéssel"
+                  loading="lazy" decoding="async"
+                  onerror="this.onerror=null;this.srcset='';this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 420%22%3E%3Crect width=%22640%22 height=%22420%22 fill=%22%23e2e8f0%22/%3E%3Crect x=%22110%22 y=%2295%22 width=%22420%22 height=%22200%22 rx=%228%22 fill=%22%23f8fafc%22 stroke=%22%2394a3b8%22 stroke-width=%222%22/%3E%3Crect x=%22100%22 y=%22285%22 width=%22440%22 height=%2245%22 rx=%226%22 fill=%22%23334155%22/%3E%3Ctext x=%22320%22 y=%22385%22 font-family=%22sans-serif%22 font-size=%2220%22 font-weight=%22bold%22 fill=%22%230f172a%22 text-anchor=%22middle%22%3EIpari egys%C3%A9gek 200 kVA-ig%3C/text%3E%3C/svg%3E';" />
+              </picture>
             </a>
             <div class="machine-body">
               <h3 class="machine-title">
-                <a href="ipari-aggregator-80-200-kva.html" class="machine-card-link">80 kVA felett 200 kVA-ig</a>
+                <a href="ipari-aggregator-80-200-kva" class="machine-card-link">80 kVA felett 200 kVA-ig</a>
               </h3>
               <p class="machine-sub">
                 Nagyobb ipari beruházások, gyárleállások vagy nagyszabású rendezvények esetén megbízható partneri
@@ -580,7 +658,7 @@
                 <li><span>Opció:</span><strong>Helyszíni üzemeltetés és felügyelet</strong></li>
                 <li><span>Árazás:</span><strong>Egyedi projektajánlat alapján</strong></li>
               </ul>
-              <a href="ipari-aggregator-80-200-kva.html" class="machine-detail-hint">Részletek →</a>
+              <a href="ipari-aggregator-80-200-kva" class="machine-detail-hint">Részletek →</a>
               <div class="machine-price-row">
                 <span>Bérleti díj:</span>
                 <strong>Egyedi projektár</strong>
@@ -589,6 +667,70 @@
                 data-select-power="Egyéb 80–200 kVA-ig">Kapcsolatfelvétel</a>
             </div>
           </article>
+        </div>
+
+        <!-- Géppark gyors összehasonlítás -->
+        <div class="compare-block">
+          <h3 class="compare-title">Melyik aggregátort válasszam? Gyors műszaki összehasonlítás</h3>
+          <p class="compare-sub">
+            Fő paraméterek és bérleti feltételek egymás mellett a gyors döntéshez.
+          </p>
+          <div class="compare-wrap">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>Jellemző</th>
+                  <th><a href="atlas-copco-qas-40">Atlas Copco QAS 40 (40 kVA)</a></th>
+                  <th><a href="zordan-lmde-80-dmeu">Zordan LMDE 80 DMEU (80 kVA)</a></th>
+                  <th><a href="ipari-aggregator-80-200-kva">80 kVA felett 200 kVA-ig</a></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Folyamatos teljesítmény</td>
+                  <td>40 kVA / 32 kW (3 × 57,7 A)</td>
+                  <td>80 kVA / 64 kW (3 × 115 A)</td>
+                  <td>100 – 200 kVA között</td>
+                </tr>
+                <tr>
+                  <td>Kivitel és zajszint (7 m)</td>
+                  <td>Hangszigetelt • 67 dB(A)</td>
+                  <td>Super Silent • 63–65 dB(A)</td>
+                  <td>Hangszigetelt konténeres / burkolt</td>
+                </tr>
+                <tr>
+                  <td>Motor / Fogyasztás</td>
+                  <td>Kubota 4 hengeres • kb. 5–9 l/óra</td>
+                  <td>Deutz 4 hengeres • kb. 11–16 l/óra</td>
+                  <td>Partneri géppark</td>
+                </tr>
+                <tr>
+                  <td>Kábelezés és elosztó</td>
+                  <td>Díjmentes (400V / 230V CEE)</td>
+                  <td>Díjmentes (400V / 230V CEE)</td>
+                  <td>Teljes kábelezés és elosztás</td>
+                </tr>
+                <tr>
+                  <td>Pécsi kiszállítás</td>
+                  <td><strong>Ingyenes (0 Ft)</strong></td>
+                  <td><strong>Ingyenes (0 Ft)</strong></td>
+                  <td>Egyedi projektajánlat alapján</td>
+                </tr>
+                <tr>
+                  <td>Bérleti díj</td>
+                  <td><strong>13 900 – 17 900 Ft/nap</strong></td>
+                  <td><strong>17 900 – 22 900 Ft/nap</strong></td>
+                  <td><strong>Egyedi projektár</strong></td>
+                </tr>
+                <tr>
+                  <td>Ajánlott felhasználás</td>
+                  <td>Építkezés, családi ház, pékség, rendezvény, E.ON áramszünet</td>
+                  <td>Daru, üzem, hűtőház, szárító, fesztivál</td>
+                  <td>Nagyobb ipari beruházás, gyárleállás, nagyszabású rendezvény</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </section>
@@ -711,14 +853,14 @@
             </thead>
             <tbody>
               <tr>
-                <td><a href="atlas-copco-qas-40.html" style="text-decoration: underline;"><strong>Atlas Copco QAS 40 (40 kVA)</strong></a></td>
+                <td><a href="atlas-copco-qas-40" style="text-decoration: underline;"><strong>Atlas Copco QAS 40 (40 kVA)</strong></a></td>
                 <td>17 900 Ft/nap</td>
                 <td>15 900 Ft/nap</td>
                 <td><strong>13 900 Ft/nap</strong></td>
                 <td>180 000 Ft</td>
               </tr>
               <tr>
-                <td><a href="zordan-lmde-80-dmeu.html" style="text-decoration: underline;"><strong>Zordan LMDE 80 DMEU (80 kVA)</strong></a></td>
+                <td><a href="zordan-lmde-80-dmeu" style="text-decoration: underline;"><strong>Zordan LMDE 80 DMEU (80 kVA)</strong></a></td>
                 <td>22 900 Ft/nap</td>
                 <td>20 900 Ft/nap</td>
                 <td><strong>17 900 Ft/nap</strong></td>
@@ -984,7 +1126,7 @@
     </div>
   </footer>
 
-  <script src="app.js?v=20261204"></script>
+  <script src="app.min.js?v=20261204c" defer></script>
 </body>
 
 </html>

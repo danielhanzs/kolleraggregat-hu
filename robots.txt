@@ -32,3 +32,4 @@ Allow: /
 
 Sitemap: https://www.kolleraggregat.hu/sitemap.xml
 # LLM összefoglaló: https://www.kolleraggregat.hu/llms.txt
+# Részletes LLM dokumentáció: https://www.kolleraggregat.hu/llms-full.txt
