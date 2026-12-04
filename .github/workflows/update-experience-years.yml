@@ -1,0 +1,54 @@
+name: Tapasztalati évek éves frissítése
+
+on:
+  schedule:
+    # Minden év január 1-jén 01:00 UTC-kor (02:00 CET, Budapest)
+    - cron: '0 1 1 1 *'
+  workflow_dispatch:
+    inputs:
+      target_year:
+        description: 'Opcionális célév (üresen hagyva az aktuális évet használja)'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  update-experience:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository letöltése
+        uses: actions/checkout@v4
+
+      - name: Python beállítása
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Tapasztalati évek frissítése
+        env:
+          INPUT_YEAR: ${{ inputs.target_year }}
+        run: |
+          if [ -n "$INPUT_YEAR" ]; then
+            python3 .github/scripts/update_experience_years.py --year "$INPUT_YEAR"
+          else
+            python3 .github/scripts/update_experience_years.py
+          fi
+
+      - name: Változások commitolása és pusholása
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Nincs változás, nincs mit commitolni."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          YEAR_COUNT=$(python3 -c 'import os, sys; from datetime import datetime; sys.path.insert(0, ".github/scripts"); import update_experience_years as u; y = int(os.environ.get("INPUT_YEAR") or datetime.now(u.TIMEZONE).year); print(y - u.START_YEAR)')
+          git add -u
+          git commit -m "Tapasztalati évek automatikus frissítése (${YEAR_COUNT} év)"
+          git push
+        env:
+          INPUT_YEAR: ${{ inputs.target_year }}
