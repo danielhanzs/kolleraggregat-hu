@@ -61,7 +61,7 @@ ErrorDocument 404 /404.html
   Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
   Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
   <FilesMatch "\.html$">
-    Header add Link "<https://www.kolleraggregat.hu/llms.txt>; rel=\"alternate\"; type=\"text/markdown\""
+    Header add Link '<https://www.kolleraggregat.hu/llms.txt>; rel="alternate"; type="text/markdown"'
   </FilesMatch>
 </IfModule>
 
