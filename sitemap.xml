@@ -66,9 +66,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://www.kolleraggregat.hu/kepek/hero-kolleraggregat-1200w.jpg</image:loc>
+      <image:loc>https://www.kolleraggregat.hu/kepek/tervezett-aramszunet-1200w.jpg</image:loc>
       <image:title>Tervezett E.ON áramszünet áthidalása aggregátorral</image:title>
-      <image:caption>Hangszigetelt aggregátor szakszerű hálózatleválasztással és földeléssel telepítve</image:caption>
+      <image:caption>Hangszigetelt sárga–szürke dízel aggregátor kültéri CEE elosztószekrénnyel és réz földelőszondával épület mellett</image:caption>
     </image:image>
   </url>
   <url>
@@ -77,9 +77,86 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://www.kolleraggregat.hu/kepek/zordan-lmde80-dmeu-1080w.jpg</image:loc>
-      <image:title>Rendezvény és esküvő aggregátor bérlés (63–67 dB(A))</image:title>
-      <image:caption>Extra halk Super Silent dízel aggregátor rendezvényekre, esküvőkre és fesztiválokra</image:caption>
+      <image:loc>https://www.kolleraggregat.hu/kepek/rendezveny-aggregator-1200w.jpg</image:loc>
+      <image:title>Rendezvény és esküvő aggregátor bérlés</image:title>
+      <image:caption>Hangszigetelt sárga–szürke dízel aggregátor rendezvénysátor mellett telepítve, CEE kábelekkel és kültéri elosztóval</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.kolleraggregat.hu/epitkezes-aggregator-berles</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.kolleraggregat.hu/kepek/epitkezes-aggregator-1200w.jpg</image:loc>
+      <image:title>Építkezés és felvonulási áram aggregátor bérlés</image:title>
+      <image:caption>Hangszigetelt sárga–szürke dízel aggregátor kültéri építkezési CEE elosztószekrénnyel felvonulási területen</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.kolleraggregat.hu/mezogazdasagi-ipari-aggregator-berles</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.kolleraggregat.hu/kepek/mezogazdasagi-aggregator-1200w.jpg</image:loc>
+      <image:title>Mezőgazdasági és üzemi aggregátor bérlés</image:title>
+      <image:caption>Hangszigetelt sárga–szürke ipari dízel aggregátor terményszárító silók és raktárépület mellett, kültéri elosztószekrénnyel</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.kolleraggregat.hu/surgossegi-aggregator-berles</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.kolleraggregat.hu/kepek/surgossegi-aggregator-1200w.jpg</image:loc>
+      <image:title>Sürgősségi aggregátor bérlés váratlan áramszünet esetén</image:title>
+      <image:caption>Hangszigetelt sárga–szürke dízel aggregátor esti üzemben üzlethelyiség előtt, CEE elosztószekrénnyel és réz földelőszondával</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.kolleraggregat.hu/aggregator-berles-arak</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.kolleraggregat.hu/kepek/aggregator-berles-csomag-1200w.jpg</image:loc>
+      <image:title>Aggregátor bérlés árak és tartozékok</image:title>
+      <image:caption>Átadásra előkészített hangszigetelt sárga–szürke aggregátor 400V és 230V ipari CEE gumikábelekkel és kültéri elosztószekrénnyel</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.kolleraggregat.hu/mekkora-aggregator-kell</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.kolleraggregat.hu/kepek/aggregator-meretezes-1200w.jpg</image:loc>
+      <image:title>Mekkora aggregátor kell? Villanyszerelői méretezés</image:title>
+      <image:caption>Villanyszerelői árammérés digitális lakatfogóval nyitott FI-relés elosztószekrény és sárga–szürke aggregátor mellett</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.kolleraggregat.hu/aggregator-bekotese-hazra</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.kolleraggregat.hu/kepek/aggregator-bekotese-1200w.jpg</image:loc>
+      <image:title>Aggregátor bekötése házra szabályosan</image:title>
+      <image:caption>1–0–2 átkapcsolószekrény, 400V CEE betápláló csatlakozó és réz földelőszonda épület külső falán sárga–szürke aggregátorral</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.kolleraggregat.hu/rolam</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.kolleraggregat.hu/kepek/villanyszerelo-eszkozok-1200w.jpg</image:loc>
+      <image:title>Koller László Dávid villanyszerelő – felszerelés és műszerek</image:title>
+      <image:caption>Villanyszerelői mérőműszer, szigetelt csavarhúzók, réz földelőszonda, CEE elosztó és sárga–szürke aggregátor a háttérben</image:caption>
     </image:image>
   </url>
 </urlset>

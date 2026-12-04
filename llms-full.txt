@@ -10,6 +10,13 @@
 - 80 kVA felett 200 kVA-ig: https://www.kolleraggregat.hu/ipari-aggregator-80-200-kva
 - Tervezett E.ON áramszünet áthidalása: https://www.kolleraggregat.hu/tervezett-aramszunet-athidalas
 - Rendezvény és esküvő aggregátor bérlés: https://www.kolleraggregat.hu/rendezveny-aggregator-berles
+- Építkezés és felvonulási áram aggregátor bérlés: https://www.kolleraggregat.hu/epitkezes-aggregator-berles
+- Mezőgazdasági és üzemi aggregátor bérlés: https://www.kolleraggregat.hu/mezogazdasagi-ipari-aggregator-berles
+- Sürgősségi aggregátor bérlés váratlan áramszünet esetén: https://www.kolleraggregat.hu/surgossegi-aggregator-berles
+- Aggregátor bérlés árak és példaszámítások: https://www.kolleraggregat.hu/aggregator-berles-arak
+- Mekkora aggregátor kell? kVA kalkulátor és méretezési útmutató: https://www.kolleraggregat.hu/mekkora-aggregator-kell
+- Aggregátor bekötése házra szabályosan: https://www.kolleraggregat.hu/aggregator-bekotese-hazra
+- Rólam – Koller László Dávid villanyszerelő: https://www.kolleraggregat.hu/rolam
 - Tömör LLM összefoglaló: https://www.kolleraggregat.hu/llms.txt
 - XML oldaltérkép: https://www.kolleraggregat.hu/sitemap.xml
 
@@ -46,6 +53,29 @@
 - **Épülethálózatra kötés / hálózatleválasztás (pl. tervezett E.ON áramszünet):** 25 000 – 35 000 Ft-tól (helyszíntől függően).
 - **Kiszállás:** Pécsre INGYENES (0 Ft); Baranya vármegye többi részén (Siklós, Harkány, Mohács, Komló és környéke) 10 000 – 15 000 Ft oda-vissza fix díj; országosan 300 – 350 Ft/km (oda-vissza számolva).
 
+## Méretezés röviden (kalkulátor: https://www.kolleraggregat.hu/mekkora-aggregator-kell)
+
+- **kW → kVA:** kVA = kW ÷ 0,8 (cos φ = 0,8). 40 kVA = 32 kW, 80 kVA = 64 kW.
+- **Áram fázisonként (400 V):** I = kVA × 1000 ÷ (1,732 × 400). 40 kVA = 57,7 A, 80 kVA = 115 A, 100 kVA = 144 A, 200 kVA = 289 A.
+- **Indítóáram:** közvetlen indítású villanymotornál ökölszabályként a motor teljesítményének háromszorosával érdemes számolni, és kb. 20% tartalékot hagyni. Tájékoztató becslés, a pontos méretezés díjmentes.
+
+## Példaszámítások (tájékoztató, kaució és üzemanyag nélkül)
+
+- Esküvő Pécsen, 1 nap, 40 kVA: 17 900 Ft bérlet + 15 000 Ft beüzemelés + 0 Ft kiszállás = 32 900 Ft.
+- Építkezés Pécsen, 5 nap, 80 kVA: 5 × 20 900 Ft = 104 500 Ft (beüzemelés és kiszállás ingyenes).
+- Telephely Mohácson, 14 nap, 40 kVA: 14 × 13 900 Ft = 194 600 Ft + 10 000–15 000 Ft kiszállás = 204 600 – 209 600 Ft.
+
+## Aggregátor bekötése házra – biztonsági szabályok
+
+- Konnektoron keresztül, két végén dugós kábellel betáplálni tilos és életveszélyes: a gép visszatáplál a közcélú hálózatra, veszélyeztetve a vezetéken dolgozó szerelőket.
+- Szabályos sorrend: (1) az épület leválasztása a közcélú hálózatról a mért oldalon, (2) földelés és FI-relés érintésvédelem, (3) az aggregátor csatlakoztatása, fázissorrend-ellenőrzés, (4) a hálózat visszatérése után leállítás és visszaállítás.
+- Állandó tartalék áramforráshoz reteszelt hálózat–aggregátor átkapcsoló (kézi 1–0–2 vagy automata ATS) szükséges.
+- Tervezett áramszünet áthidalását Baranyában (E.ON Dél-dunántúli Áramhálózati Zrt.) és országosan az ELMŰ, az MVM Démász, az MVM Émász és az OPUS TITÁSZ területén is vállalom.
+
+## Sürgős igény
+
+Váratlan áramszünetnél a +36 30 479 8333 telefonszám (egész héten hívható) a leggyorsabb. Fix kiérkezési idő nincs: a kiszállás a gépek foglaltságától és a távolságtól függ, telefonon azonnal egyeztethető.
+
 ## Gyakori kérdések (GYIK)
 
 **Mekkora teljesítményű aggregátorra van szükségem (5–200 kVA)?**
@@ -71,7 +101,7 @@ Saját 40 kVA és 80 kVA aggregátorainknál Pécsre ingyenes a kiszállítás. 
 
 ## Elérhetőségek és jogi adatok
 
-- **Vállalkozó:** Koller László Dávid egyéni vállalkozó – villanyszerelő (14 év tapasztalat)
+- **Vállalkozó:** Koller László Dávid egyéni vállalkozó – villanyszerelő (14 év tapasztalat) – https://www.kolleraggregat.hu/rolam
 - **Adószám:** 68638179-2-22
 - **Telephely:** 7847 Drávaszerdahely, Kossuth utca 59., Baranya vármegye, Magyarország
 - **Telefon (hívható egész héten):** +36 30 479 8333 (06 30 479 8333)
