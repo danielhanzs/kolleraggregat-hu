@@ -1,10 +1,11 @@
 # Kolleraggregat.hu – Aggregátor bérlés Pécs, Baranya és országosan (5–200 kVA)
 
-> A Kolleraggregat.hu (Koller László Dávid egyéni vállalkozó, 14 év villanyszerelői tapasztalat) 5–200 kVA teljesítményű hangszigetelt dízel aggregátorok bérbeadását és kulcsrakész villanyszerelői telepítését végzi drávaszerdahelyi központtal Pécsen, Baranya vármegyében és Magyarország egész területén. Saját 40 kVA és 80 kVA gépeknél Pécsre ingyenes (díjmentes) a kiszállítás. Minden bérléshez díjmentes 400V / 230V CEE ipari gumikábelezés és szabványos elosztószekrény jár, 3 napos bérléstől pedig a helyszíni beüzemelés és földelés is ingyenes.
+> A Kolleraggregat.hu (Koller László Dávid egyéni vállalkozó, 14 év villanyszerelői tapasztalat) 5–200 kVA teljesítményű hangszigetelt dízel aggregátorok bérbeadását és kulcsrakész villanyszerelői telepítését végzi drávaszerdahelyi központtal Pécsen, Baranya vármegyében és Magyarország egész területén. Saját (11,1 kW, 40 kVA és 80 kVA) gépeknél Pécsre ingyenes (díjmentes) a kiszállítás. Minden bérléshez díjmentes 400V / 230V CEE ipari gumikábelezés és szabványos elosztószekrény jár, 3 napos bérléstől pedig a helyszíni beüzemelés és földelés is ingyenes.
 
 ## Főoldal és géppark aloldalak
 
 - [Főoldal – Aggregátor bérlés Pécs, Baranya és országosan](https://www.kolleraggregat.hu/): Áttekintés az aggregátor bérlésről (5–200 kVA), 14 év villanyszerelői tapasztalattal, Pécsre ingyenes kiszállítással, ártáblázattal, gyakori kérdésekkel és ajánlatkérő űrlappal.
+- [Wacker Neuson GS 12Ai (11,1 kW) aggregátor bérlés Pécs, Baranya](https://www.kolleraggregat.hu/wacker-neuson-gs-12ai): Saját tulajdonú 11,1 kW maximális (9,4 kW folyamatos 400 V / 5,0 kW 230 V) Honda GX630 benzines, Mecc Alte szinkron generátoros mobil áramfejlesztő bérlése Pécsre ingyenes kiszállítással, 1–6 napra 10 000 Ft/nap, 7+ napra 7 000 Ft/nap.
 - [Atlas Copco QAS 40 (40 kVA) aggregátor bérlés Pécs, Baranya](https://www.kolleraggregat.hu/atlas-copco-qas-40): Saját tulajdonú 40 kVA / 32 kW (3 × 57,7 A) hangszigetelt Kubota motoros dízel aggregátor bérlése Pécsre ingyenes kiszállítással, 13 900 Ft/nap-tól, 67 dB(A) zajszinttel.
 - [Zordan LMDE 80 DMEU (80 kVA) aggregátor bérlés Pécs, Baranya](https://www.kolleraggregat.hu/zordan-lmde-80-dmeu): Saját tulajdonú 80 kVA / 64 kW (3 × 115 A) Super Silent Deutz motoros ipari dízel aggregátor bérlése Pécsre ingyenes kiszállítással, 17 900 Ft/nap-tól, 63–65 dB(A) zajszinttel.
 - [80 kVA felett 200 kVA-ig ipari aggregátor bérlés Pécs, Baranya és országosan](https://www.kolleraggregat.hu/ipari-aggregator-80-200-kva): 100–200 kVA teljesítményű hangszigetelt konténeres/burkolt ipari egységek partneri gépparkból, teljes kábelezéssel és opcionális helyszíni felügyelettel, egyedi projektajánlat alapján.
@@ -23,6 +24,14 @@
 
 ## Géppark és bérleti díjak (Ft/nap)
 
+- **Wacker Neuson GS 12Ai (11,1 kW max / 9,4 kW folyamatos 3~, 5,0 kW 1~):**
+  - Napi bérlés (1–6 nap): 10 000 Ft/nap
+  - Heti / hosszú táv (7+ nap): 7 000 Ft/nap
+  - Kaució: Egyedi
+  - Kiszállítás: Pécsre INGYENES | Baranya többi részén 10 000–15 000 Ft oda-vissza | Országosan 300–350 Ft/km oda-vissza
+  - Motor: Honda GX630 (688 cm³, V-twin benzines, elektromos önindító) | Generátor: Mecc Alte T20FS-160 (szinkron) | Fogyasztás: kb. 3,9 liter/óra (24 l tank) | Tömeg: 177 kg | Hangteljesítmény (LWA): 96 dB(A) | Védettség: IP23M
+  - Csatlakozók: 2× 230 V / 16 A Schuko, 1× 230 V / 16 A CEE, 1× 400 V / 16 A CEE
+  - Ajánlott felhasználás: kisebb építkezések, felújítások, szerszámgépek, családi házak alapvető fogyasztói, kisebb rendezvények.
 - **Atlas Copco QAS 40 (40 kVA / 32 kW, ESP 44 kVA):**
   - 1–3 napos bérlés: 17 900 Ft/nap
   - 4–10 napos bérlés: 15 900 Ft/nap
@@ -45,11 +54,12 @@
 
 ## Szolgáltatási feltételek és díjak
 
+- **Árak tájékoztató jellege:** A honlapon feltüntetett árak becsült, kizárólag irányadó összegek; a végleges összeget és a tényleges költségeket minden esetben a személyre szabott, tényleges árajánlat tartalmazza.
 - **Üzemmód:** A bérleti díjak napi 8–12 üzemórás használatra és teli tankos átadás-átvételre vonatkoznak.
 - **Ipari kábelezés és elosztószekrények (400V / 230V CEE):** Díjmentes a bérlés mellé.
 - **Helyszíni beüzemelés és szabványos földelés:** 3 napos bérléstől ingyenes (1–2 napos bérlésnél egyszeri 15 000 Ft).
 - **Épülethálózatra kötés / hálózatleválasztás (pl. tervezett E.ON áramszünethez):** 25 000 – 35 000 Ft-tól (helyszíntől függően). Baranyában az E.ON Dél-dunántúli Áramhálózati Zrt. az elosztó; országosan az ELMŰ, az MVM Démász, az MVM Émász és az OPUS TITÁSZ területén is vállalom.
-- **Kiszállási díj (saját 40 és 80 kVA gépeknél):** Pécsre INGYENES; Baranya vármegye többi részén (Siklós, Harkány, Mohács, Komló és környéke) 10 000 – 15 000 Ft oda-vissza fix díj; országosan 300 – 350 Ft/km (oda-vissza számolva).
+- **Kiszállási díj (saját (11,1 kW, 40 és 80 kVA) gépeknél):** Pécsre INGYENES; Baranya vármegye többi részén (Siklós, Harkány, Mohács, Komló és környéke) 10 000 – 15 000 Ft oda-vissza fix díj; országosan 300 – 350 Ft/km (oda-vissza számolva).
 - **Kiegészítő szolgáltatások:** Díjmentes előzetes teljesítmény-méretezés, igény esetén helyszíni üzemeltetés és felügyelet.
 
 ## Elérhetőségek és vállalkozói adatok

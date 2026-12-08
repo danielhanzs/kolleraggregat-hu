@@ -3,13 +3,18 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.kolleraggregat.hu/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://www.kolleraggregat.hu/kepek/hero-kolleraggregat-1200w.jpg</image:loc>
       <image:title>Hangszigetelt 40 kVA dízel aggregátor szakszerű telepítéssel</image:title>
       <image:caption>Hangszigetelt 40 kVA dízel aggregátor kültéri elosztószekrénnyel és szabványos földeléssel</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.kolleraggregat.hu/kepek/wacker-neuson-gs-12ai-848w.jpg</image:loc>
+      <image:title>Wacker Neuson GS 12Ai (11,1 kW) benzines aggregátor</image:title>
+      <image:caption>Wacker Neuson GS 12Ai Honda GX630 háromfázisú mobil áramfejlesztő bérbeadás</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://www.kolleraggregat.hu/kepek/atlas-copco-qas40-1080w.jpg</image:loc>
@@ -28,8 +33,19 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.kolleraggregat.hu/wacker-neuson-gs-12ai</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.kolleraggregat.hu/kepek/wacker-neuson-gs-12ai-848w.jpg</image:loc>
+      <image:title>Wacker Neuson GS 12Ai (11,1 kW) aggregátor bérlés</image:title>
+      <image:caption>Wacker Neuson GS 12Ai 11,1 kW Honda GX630 benzines háromfázisú aggregátor bérlés Pécsre ingyenes kiszállítással</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.kolleraggregat.hu/atlas-copco-qas-40</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -40,7 +56,7 @@
   </url>
   <url>
     <loc>https://www.kolleraggregat.hu/zordan-lmde-80-dmeu</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -51,7 +67,7 @@
   </url>
   <url>
     <loc>https://www.kolleraggregat.hu/ipari-aggregator-80-200-kva</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -62,7 +78,7 @@
   </url>
   <url>
     <loc>https://www.kolleraggregat.hu/tervezett-aramszunet-athidalas</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -73,7 +89,7 @@
   </url>
   <url>
     <loc>https://www.kolleraggregat.hu/rendezveny-aggregator-berles</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -84,7 +100,7 @@
   </url>
   <url>
     <loc>https://www.kolleraggregat.hu/epitkezes-aggregator-berles</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -95,7 +111,7 @@
   </url>
   <url>
     <loc>https://www.kolleraggregat.hu/mezogazdasagi-ipari-aggregator-berles</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -106,7 +122,7 @@
   </url>
   <url>
     <loc>https://www.kolleraggregat.hu/surgossegi-aggregator-berles</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -117,7 +133,7 @@
   </url>
   <url>
     <loc>https://www.kolleraggregat.hu/aggregator-berles-arak</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -128,7 +144,7 @@
   </url>
   <url>
     <loc>https://www.kolleraggregat.hu/mekkora-aggregator-kell</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -139,7 +155,7 @@
   </url>
   <url>
     <loc>https://www.kolleraggregat.hu/aggregator-bekotese-hazra</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -150,7 +166,7 @@
   </url>
   <url>
     <loc>https://www.kolleraggregat.hu/rolam</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>

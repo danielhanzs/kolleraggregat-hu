@@ -84,9 +84,27 @@
     selectPower(defaultPower, false);
   }
 
-  // Kártya kattintás -> külön aloldal (kivéve a Kapcsolatfelvétel gomb és szövegkijelölés)
-  document.querySelectorAll('[data-card-href]').forEach(function (card) {
-    card.addEventListener('click', function (event) {
+  var suppressCardClickUntil = 0;
+
+  // Kártya kattintás -> külön aloldal (event delegation a klónozott kártyákhoz is)
+  document.addEventListener('click', function (event) {
+    if (Date.now() < suppressCardClickUntil) {
+      if (event.target.closest('[data-fleet-carousel]')) {
+        event.preventDefault();
+      }
+      return;
+    }
+
+    var powerTrigger = event.target.closest('[data-select-power]');
+    if (powerTrigger) {
+      event.preventDefault();
+      var targetPower = powerTrigger.getAttribute('data-select-power');
+      selectPower(targetPower, true);
+      return;
+    }
+
+    var card = event.target.closest('[data-card-href]');
+    if (card) {
       if (event.target.closest('a, button')) return;
       var selection = window.getSelection ? window.getSelection().toString() : '';
       if (selection && selection.length > 0) return;
@@ -94,17 +112,237 @@
       if (href) {
         window.location.href = href;
       }
-    });
+    }
   });
 
-  // Kapcsolatfelvétel gombok -> űrlap előre kitöltése és görgetés
-  document.querySelectorAll('[data-select-power]').forEach(function (trigger) {
-    trigger.addEventListener('click', function (event) {
-      event.preventDefault();
-      var targetPower = trigger.getAttribute('data-select-power');
-      selectPower(targetPower, true);
-    });
-  });
+  // Géppark végtelenített carousel (hoverre megáll, görgővel, nyilakkal és húzással pörgethető)
+  var carouselRoot = document.querySelector('[data-fleet-carousel]');
+  if (carouselRoot) {
+    var viewport = carouselRoot.querySelector('.fleet-carousel-viewport');
+    var track = carouselRoot.querySelector('.fleet-carousel-track');
+    var prevBtn = document.querySelector('[data-carousel-prev]');
+    var nextBtn = document.querySelector('[data-carousel-next]');
+    var controlsWrap = document.querySelector('.fleet-carousel-controls');
+
+    if (viewport && track) {
+      var originals = Array.prototype.slice.call(track.children);
+      if (originals.length > 1) {
+        var firstClone = null;
+        originals.forEach(function (card, idx) {
+          var clone = card.cloneNode(true);
+          clone.setAttribute('aria-hidden', 'true');
+          clone.setAttribute('data-carousel-clone', 'true');
+          clone.querySelectorAll('a, button, input, select, textarea').forEach(function (el) {
+            el.setAttribute('tabindex', '-1');
+          });
+          if (idx === 0) firstClone = clone;
+          track.appendChild(clone);
+        });
+
+        var loopWidth = 0;
+        var stepWidth = 0;
+        var currentOffset = 0;
+        var targetOffset = 0;
+        var autoSpeed = 42; // px / másodperc
+        var isHovered = false;
+        var isFocused = false;
+        var isDragging = false;
+        var dragStartX = 0;
+        var dragStartY = 0;
+        var dragStartOffset = 0;
+        var dragLockedHorizontal = false;
+        var dragMoved = false;
+        var lastTime = 0;
+        var reducedMotionQuery = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+        var prefersReducedMotion = reducedMotionQuery ? reducedMotionQuery.matches : false;
+
+        if (reducedMotionQuery && reducedMotionQuery.addEventListener) {
+          reducedMotionQuery.addEventListener('change', function (e) {
+            prefersReducedMotion = e.matches;
+          });
+        }
+
+        function measure() {
+          if (!firstClone || !originals[0]) return;
+          var newLoopWidth = firstClone.offsetLeft - originals[0].offsetLeft;
+          if (newLoopWidth > 0) {
+            if (loopWidth > 0) {
+              var ratio = currentOffset / loopWidth;
+              currentOffset = ratio * newLoopWidth;
+              targetOffset = currentOffset;
+            }
+            loopWidth = newLoopWidth;
+          }
+          if (originals.length > 1) {
+            stepWidth = originals[1].offsetLeft - originals[0].offsetLeft;
+          } else {
+            stepWidth = originals[0].offsetWidth + 20;
+          }
+        }
+
+        function normalizeOffsets() {
+          if (loopWidth <= 0) return;
+          while (currentOffset >= loopWidth) {
+            currentOffset -= loopWidth;
+            targetOffset -= loopWidth;
+          }
+          while (currentOffset < 0) {
+            currentOffset += loopWidth;
+            targetOffset += loopWidth;
+          }
+        }
+
+        function stepBy(delta) {
+          if (stepWidth <= 0) measure();
+          targetOffset += delta;
+        }
+
+        function pauseHover() {
+          isHovered = true;
+          targetOffset = currentOffset;
+        }
+
+        function resumeHover() {
+          isHovered = false;
+        }
+
+        carouselRoot.addEventListener('mouseenter', pauseHover);
+        carouselRoot.addEventListener('mouseleave', resumeHover);
+        if (controlsWrap) {
+          controlsWrap.addEventListener('mouseenter', pauseHover);
+          controlsWrap.addEventListener('mouseleave', resumeHover);
+        }
+
+        carouselRoot.addEventListener('focusin', function () {
+          isFocused = true;
+          targetOffset = currentOffset;
+        });
+        carouselRoot.addEventListener('focusout', function (e) {
+          if (!carouselRoot.contains(e.relatedTarget)) {
+            isFocused = false;
+          }
+        });
+
+        if (prevBtn) {
+          prevBtn.addEventListener('click', function () {
+            stepBy(-stepWidth);
+          });
+        }
+        if (nextBtn) {
+          nextBtn.addEventListener('click', function () {
+            stepBy(stepWidth);
+          });
+        }
+
+        viewport.addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowLeft') {
+            e.preventDefault();
+            stepBy(-stepWidth);
+          } else if (e.key === 'ArrowRight') {
+            e.preventDefault();
+            stepBy(stepWidth);
+          }
+        });
+
+        viewport.addEventListener('wheel', function (e) {
+          var rawDelta = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+          if (!rawDelta) return;
+          e.preventDefault();
+          isDragging = false;
+          viewport.classList.remove('is-dragging');
+          var multiplier = e.deltaMode === 1 ? 36 : (e.deltaMode === 2 ? 260 : 1.15);
+          targetOffset += rawDelta * multiplier;
+        }, { passive: false });
+
+        viewport.addEventListener('dragstart', function (e) {
+          e.preventDefault();
+        });
+
+        // Egér / érintés húzás (swipe)
+        viewport.addEventListener('pointerdown', function (e) {
+          if (e.pointerType === 'mouse' && e.button !== 0) return;
+          if (e.target.closest('button')) return;
+          isDragging = true;
+          dragLockedHorizontal = false;
+          dragMoved = false;
+          dragStartX = e.clientX;
+          dragStartY = e.clientY;
+          dragStartOffset = currentOffset;
+          targetOffset = currentOffset;
+        });
+
+        window.addEventListener('pointermove', function (e) {
+          if (!isDragging) return;
+          if (e.pointerType === 'mouse' && (e.buttons & 1) === 0) {
+            endDrag();
+            return;
+          }
+          var dx = e.clientX - dragStartX;
+          var dy = e.clientY - dragStartY;
+          if (!dragLockedHorizontal) {
+            if (Math.abs(dx) < 8 && Math.abs(dy) < 8) return;
+            if (Math.abs(dy) > Math.abs(dx)) {
+              isDragging = false;
+              viewport.classList.remove('is-dragging');
+              return;
+            }
+            dragLockedHorizontal = true;
+            viewport.classList.add('is-dragging');
+          }
+          dragMoved = true;
+          currentOffset = dragStartOffset - dx;
+          targetOffset = currentOffset;
+          normalizeOffsets();
+          track.style.transform = 'translate3d(' + (-currentOffset) + 'px, 0, 0)';
+        });
+
+        function endDrag() {
+          if (!isDragging) return;
+          isDragging = false;
+          viewport.classList.remove('is-dragging');
+          if (dragMoved) {
+            suppressCardClickUntil = Date.now() + 260;
+          }
+        }
+
+        window.addEventListener('pointerup', endDrag);
+        window.addEventListener('pointercancel', endDrag);
+        window.addEventListener('blur', endDrag);
+
+        window.addEventListener('resize', measure);
+        measure();
+
+        function tick(now) {
+          if (!lastTime) lastTime = now;
+          var dt = Math.min((now - lastTime) / 1000, 0.05);
+          lastTime = now;
+
+          if (loopWidth <= 0) {
+            measure();
+          }
+
+          if (loopWidth > 0 && !isDragging) {
+            if (!isHovered && !isFocused && !prefersReducedMotion && !document.hidden) {
+              targetOffset += autoSpeed * dt;
+            }
+            var diff = targetOffset - currentOffset;
+            if (Math.abs(diff) < 0.15) {
+              currentOffset = targetOffset;
+            } else {
+              var ease = 1 - Math.exp(-10 * dt);
+              currentOffset += diff * ease;
+            }
+            normalizeOffsets();
+            track.style.transform = 'translate3d(' + (-currentOffset) + 'px, 0, 0)';
+          }
+
+          window.requestAnimationFrame(tick);
+        }
+
+        window.requestAnimationFrame(tick);
+      }
+    }
+  }
 })();
 
 function updateCustomerType() {
