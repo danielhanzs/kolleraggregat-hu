@@ -238,6 +238,28 @@
             "price": 7000,
             "priceCurrency": "HUF",
             "priceValidUntil": "2027-12-31",
+            "validFrom": "2026-01-01",
+            "hasMerchantReturnPolicy": {
+              "@type": "MerchantReturnPolicy",
+              "applicableCountry": "HU",
+              "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+            },
+            "shippingDetails": {
+              "@type": "OfferShippingDetails",
+              "shippingRate": {
+                "@type": "MonetaryAmount",
+                "value": 0,
+                "currency": "HUF"
+              },
+              "shippingDestination": {
+                "@type": "DefinedRegion",
+                "addressCountry": "HU",
+                "postalCodeRange": {
+                  "postalCodeBegin": "7600",
+                  "postalCodeEnd": "7636"
+                }
+              }
+            },
             "availability": "https://schema.org/InStock",
             "itemCondition": "https://schema.org/UsedCondition",
             "priceSpecification": {
