@@ -20,9 +20,11 @@
 - [Aggregátor bérlés árak és példaszámítások](https://www.kolleraggregat.hu/aggregator-berles-arak): Minden díj egy helyen: napidíjak, kaució, beüzemelés, hálózatleválasztás, kiszállás; kiszámolt példák (pl. pécsi egynapos 40 kVA bérlés: 32 900 Ft + kaució).
 - [Mekkora aggregátor kell? kVA kalkulátor és méretezési útmutató](https://www.kolleraggregat.hu/mekkora-aggregator-kell): Interaktív kalkulátor és útmutató: kVA = kW ÷ 0,8; a legnagyobb villanymotor indításához háromszoros igénnyel és 20% tartalékkal érdemes számolni; 40 kVA = 57,7 A, 80 kVA = 115 A fázisonként.
 - [Aggregátor bekötése házra szabályosan](https://www.kolleraggregat.hu/aggregator-bekotese-hazra): Miért tilos és életveszélyes a konnektoros visszatáplálás, hogyan zajlik a szabályos hálózatleválasztás, földelés és bekötés, és mi a kézi (1–0–2) és az automata (ATS) átkapcsoló szerepe.
-- [Rólam – Koller László Dávid villanyszerelő](https://www.kolleraggregat.hu/rolam): A vállalkozás tulajdonosa: villanyszerelő 14 év tapasztalattal, aki a méretezést, a kiszállítást és a bekötést egy kézben végzi; vállalkozói adatok.
+- [Rólam – Koller László Dávid villanyszerelő](https://www.kolleraggregat.hu/rolam): A vállalkozás tulajdonosa: villanyszerelő 14 év tapasztalattal, aki saját gépekkel (11,1 kW, 40 és 80 kVA) dolgozik, és a méretezést, a kiszállítást és a bekötést egy kézben végzi; vállalkozói adatok.
 
 ## Géppark és bérleti díjak (Ft/nap)
+
+Saját tulajdonú gépek: Wacker Neuson GS 12Ai (11,1 kW), Atlas Copco QAS 40 (40 kVA) és Zordan LMDE 80 DMEU (80 kVA). 80 kVA felett 200 kVA-ig partneri gépparkból biztosítok egységeket, egyedi projektajánlat alapján.
 
 - **Wacker Neuson GS 12Ai (11,1 kW max / 9,4 kW folyamatos 3~, 5,0 kW 1~):**
   - Napi bérlés (1–6 nap): 10 000 Ft/nap
